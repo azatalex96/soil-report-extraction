@@ -18,6 +18,8 @@ Requirements: Python ≥ 3.12 and an Anthropic API key.
 ```bash
 python -m venv .venv
 # Windows:      .venv\Scripts\activate
+#               (PowerShell says "running scripts is disabled"? run once:
+#                Set-ExecutionPolicy -Scope CurrentUser RemoteSigned)
 # macOS/Linux:  source .venv/bin/activate
 pip install -e ".[dev]"
 echo ANTHROPIC_API_KEY=sk-ant-... > .env      # or export ANTHROPIC_API_KEY
@@ -30,6 +32,8 @@ soilx extract reports/agri-italia/AGRI-2022-A6-redacted.pdf
 #   AGRI 2000 ITALIA: 22 measurements (22 auto_ok, 0 needs_review), 0 advice, 0 issues, cost $0.1434 -> AGRI-2022-A6-redacted.proposal.json
 
 soilx extract page1.jpg page2.jpg -o report.json --model claude-haiku-5-5 --effort low
+soilx extract "C:\path with spaces\report.pdf"     # quote paths that contain spaces
+soilx extract --help                                # all options
 ```
 
 Defaults: `--method vision --model claude-opus-5-5 --effort high`. Other options: `--method text`
@@ -52,7 +56,7 @@ soilx eval --split heldout --config vision-haiku-5-5-low
 **Tests.**
 
 ```bash
-pytest              # 213 offline tests
+pytest              # 214 offline tests
 pytest -m live      # 1 live API call (Haiku)
 ```
 

@@ -1,0 +1,342 @@
+{
+  "schema_version": "1.0",
+  "report": {
+    "document_type": "soil_test",
+    "lab_name": "Eurofins Agro",
+    "lab_country": "Netherlands",
+    "language": "en",
+    "input_kind": "pdf_text",
+    "decimal_separator": ",",
+    "lab_sample_id": "501557/006515093",
+    "client_sample_name": "Sample N4: A6",
+    "sampling_depth_cm": {
+      "from_cm": 20.0,
+      "to_cm": 30.0
+    },
+    "sampling_date": "07-11-2024",
+    "report_date": "13-11-2024"
+  },
+  "measurements": [
+    {
+      "id": "m1",
+      "analyte": "N",
+      "analyte_label": "Total N stock",
+      "pool": "soil_stock",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "1320",
+        "number": 1320.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "kg N/ha",
+        "normalized": "kg/ha"
+      },
+      "kind": "derived",
+      "lab_reference": {
+        "range_raw": "1200 - 1800",
+        "low": 1200.0,
+        "high": 1800.0,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [
+          "p1:L40"
+        ],
+        "label_line_ids": [
+          "p1:L38"
+        ],
+        "bbox": [
+          0.1714670389640231,
+          0.3450357976265588,
+          0.5528961438090861,
+          0.3545817105617206
+        ],
+        "quote": "",
+        "grounding": "verified"
+      },
+      "review": {
+        "status": "auto_ok",
+        "reasons": []
+      }
+    },
+    {
+      "id": "m2",
+      "analyte": "P",
+      "analyte_label": "P-plant available",
+      "pool": "plant_available",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "3,9",
+        "number": 3.9,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "kg P/ha",
+        "normalized": "kg/ha"
+      },
+      "kind": "derived",
+      "lab_reference": {
+        "range_raw": "2,6 - 4,3",
+        "low": 2.6,
+        "high": 4.3,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [
+          "p1:L65"
+        ],
+        "label_line_ids": [
+          "p1:L63"
+        ],
+        "bbox": [
+          0.1714670389640231,
+          0.4373872444352175,
+          0.545359225233062,
+          0.4469331573703793
+        ],
+        "quote": "",
+        "grounding": "verified"
+      },
+      "review": {
+        "status": "auto_ok",
+        "reasons": []
+      }
+    },
+    {
+      "id": "m3",
+      "analyte": "pH",
+      "analyte_label": "Acidity (pH)",
+      "pool": "other",
+      "expressed_as": null,
+      "method": {
+        "raw": "Em: NIRS",
+        "code": "nirs"
+      },
+      "value": {
+        "raw": "6,8",
+        "number": 6.8,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": null,
+        "normalized": "1"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": "> 6,4",
+        "low": 6.4,
+        "high": null,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [
+          "p1:L141"
+        ],
+        "label_line_ids": [
+          "p1:L140"
+        ],
+        "bbox": [
+          0.1714670389640231,
+          0.6939192746993765,
+          0.5454026166130514,
+          0.7034651876345382
+        ],
+        "quote": "",
+        "grounding": "verified"
+      },
+      "review": {
+        "status": "auto_ok",
+        "reasons": []
+      }
+    },
+    {
+      "id": "m4",
+      "analyte": "OM",
+      "analyte_label": "Organic matter",
+      "pool": "total",
+      "expressed_as": null,
+      "method": {
+        "raw": "Em: NIRS",
+        "code": "nirs"
+      },
+      "value": {
+        "raw": "2,6",
+        "number": 2.6,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "%",
+        "normalized": "%"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": null,
+        "low": null,
+        "high": null,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [
+          "p1:L148"
+        ],
+        "label_line_ids": [
+          "p1:L146"
+        ],
+        "bbox": [
+          0.1714670389640231,
+          0.7247030298953385,
+          0.5453964105173319,
+          0.7342489428305004
+        ],
+        "quote": "",
+        "grounding": "verified"
+      },
+      "review": {
+        "status": "auto_ok",
+        "reasons": []
+      }
+    },
+    {
+      "id": "m5",
+      "analyte": "CEC",
+      "analyte_label": "Cation Exch. Cap.(CEC)",
+      "pool": "other",
+      "expressed_as": null,
+      "method": {
+        "raw": "Em: NIRS",
+        "code": "nirs"
+      },
+      "value": {
+        "raw": "263",
+        "number": 263.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "mmol+/kg",
+        "normalized": "mmol(+)/kg"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": "> 224",
+        "low": 224.0,
+        "high": null,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [
+          "p1:L169"
+        ],
+        "label_line_ids": [
+          "p1:L168"
+        ],
+        "bbox": [
+          0.1714670389640231,
+          0.8273158854939875,
+          0.5491059118960084,
+          0.8368617984291493
+        ],
+        "quote": "",
+        "grounding": "verified"
+      },
+      "review": {
+        "status": "auto_ok",
+        "reasons": []
+      }
+    }
+  ],
+  "advice": [
+    {
+      "id": "a1",
+      "category": "fertilizer_rate",
+      "nutrient": "K",
+      "amount": {
+        "raw": "230",
+        "number": 230.0,
+        "unit": "kg/ha"
+      },
+      "crop": null,
+      "period": "4 years",
+      "text": "Potassium (K2O) 230 kg/ha",
+      "source": {
+        "page": 2,
+        "line_ids": [
+          "p2:L54",
+          "p2:L55",
+          "p2:L56"
+        ],
+        "bbox": [
+          0.17166921150784534,
+          0.4194300418228548,
+          0.4569020503709296,
+          0.4309995746386023
+        ],
+        "grounding": "verified"
+      }
+    }
+  ],
+  "issues": [
+    {
+      "severity": "warning",
+      "code": "uncited_values",
+      "message": "43 of 48 bare numbers on page 1 are not cited by any value or advice; the extraction may be incomplete",
+      "refs": []
+    },
+    {
+      "severity": "warning",
+      "code": "uncited_values",
+      "message": "10 of 11 bare numbers on page 2 are not cited by any value or advice; the extraction may be incomplete",
+      "refs": []
+    },
+    {
+      "severity": "warning",
+      "code": "uncited_values",
+      "message": "27 of 27 bare numbers on page 3 are not cited by any value or advice; the extraction may be incomplete",
+      "refs": []
+    },
+    {
+      "severity": "warning",
+      "code": "uncited_values",
+      "message": "37 of 37 bare numbers on page 7 are not cited by any value or advice; the extraction may be incomplete",
+      "refs": []
+    }
+  ],
+  "run": {
+    "model": "claude-sonnet-5-5",
+    "effort": "low",
+    "method": "vision",
+    "input_tokens": 44993,
+    "output_tokens": 1095,
+    "cost_usd": 0.100936,
+    "seconds": 7.48,
+    "fallback_used": false
+  }
+}

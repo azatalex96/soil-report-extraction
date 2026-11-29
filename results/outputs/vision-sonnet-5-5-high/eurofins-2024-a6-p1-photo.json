@@ -1,0 +1,2379 @@
+{
+  "schema_version": "1.0",
+  "report": {
+    "document_type": "soil_test",
+    "lab_name": "Eurofins Agro",
+    "lab_country": "Netherlands",
+    "language": "English",
+    "input_kind": "image",
+    "decimal_separator": ",",
+    "lab_sample_id": "501557/006515093",
+    "client_sample_name": "N4: A6",
+    "sampling_depth_cm": null,
+    "sampling_date": "07-11-2024",
+    "report_date": "13-11-2024"
+  },
+  "measurements": [
+    {
+      "id": "m1",
+      "analyte": "N",
+      "analyte_label": "Total N stock",
+      "pool": "soil_stock",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "1320",
+        "number": 1320.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "kg N/ha",
+        "normalized": "kg/ha"
+      },
+      "kind": "derived",
+      "lab_reference": {
+        "range_raw": "1200 - 1800",
+        "low": 1200.0,
+        "high": 1800.0,
+        "rating_raw": null,
+        "rating": null,
+        "bar": {
+          "label": "good",
+          "level": "optimum",
+          "position": null,
+          "measured_label": null,
+          "neighbour_label": null,
+          "status": "image_only"
+        }
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.465,
+          0.347,
+          0.491,
+          0.357
+        ],
+        "quote": "1320",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m2",
+      "analyte": "CN_ratio",
+      "analyte_label": "C/N ratio",
+      "pool": "ratio",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "11",
+        "number": 11.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": null,
+        "normalized": "1"
+      },
+      "kind": "derived",
+      "lab_reference": {
+        "range_raw": "13 - 17",
+        "low": 13.0,
+        "high": 17.0,
+        "rating_raw": null,
+        "rating": null,
+        "bar": {
+          "label": "rath.low",
+          "level": "low",
+          "position": null,
+          "measured_label": null,
+          "neighbour_label": null,
+          "status": "image_only"
+        }
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.465,
+          0.357,
+          0.481,
+          0.367
+        ],
+        "quote": "11",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m3",
+      "analyte": "N",
+      "analyte_label": "N-supplying capacity",
+      "pool": "supplying_capacity",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "25",
+        "number": 25.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "kg N/ha",
+        "normalized": "kg/ha"
+      },
+      "kind": "derived",
+      "lab_reference": {
+        "range_raw": "95 - 145",
+        "low": 95.0,
+        "high": 145.0,
+        "rating_raw": null,
+        "rating": null,
+        "bar": {
+          "label": "low",
+          "level": "very_low",
+          "position": null,
+          "measured_label": null,
+          "neighbour_label": null,
+          "status": "image_only"
+        }
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.465,
+          0.366,
+          0.481,
+          0.376
+        ],
+        "quote": "25",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m4",
+      "analyte": "S",
+      "analyte_label": "S-plant available",
+      "pool": "plant_available",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "50",
+        "number": 50.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "kg S/ha",
+        "normalized": "kg/ha"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": "20 - 30",
+        "low": 20.0,
+        "high": 30.0,
+        "rating_raw": null,
+        "rating": null,
+        "bar": {
+          "label": "high",
+          "level": "very_high",
+          "position": null,
+          "measured_label": null,
+          "neighbour_label": null,
+          "status": "image_only"
+        }
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.466,
+          0.385,
+          0.481,
+          0.395
+        ],
+        "quote": "50",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m5",
+      "analyte": "S",
+      "analyte_label": "Total S stock",
+      "pool": "soil_stock",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "1020",
+        "number": 1020.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "kg S/ha",
+        "normalized": "kg/ha"
+      },
+      "kind": "derived",
+      "lab_reference": {
+        "range_raw": "260 - 485",
+        "low": 260.0,
+        "high": 485.0,
+        "rating_raw": null,
+        "rating": null,
+        "bar": {
+          "label": "high",
+          "level": "very_high",
+          "position": null,
+          "measured_label": null,
+          "neighbour_label": null,
+          "status": "image_only"
+        }
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.467,
+          0.394,
+          0.495,
+          0.404
+        ],
+        "quote": "1020",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m6",
+      "analyte": "CS_ratio",
+      "analyte_label": "C/S ratio",
+      "pool": "ratio",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "15",
+        "number": 15.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": null,
+        "normalized": "1"
+      },
+      "kind": "derived",
+      "lab_reference": {
+        "range_raw": "50 - 75",
+        "low": 50.0,
+        "high": 75.0,
+        "rating_raw": null,
+        "rating": null,
+        "bar": {
+          "label": "low",
+          "level": "very_low",
+          "position": null,
+          "measured_label": null,
+          "neighbour_label": null,
+          "status": "image_only"
+        }
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.466,
+          0.404,
+          0.481,
+          0.414
+        ],
+        "quote": "15",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m7",
+      "analyte": "S",
+      "analyte_label": "S-supplying capacity",
+      "pool": "supplying_capacity",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "24",
+        "number": 24.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "kg S/ha",
+        "normalized": "kg/ha"
+      },
+      "kind": "derived",
+      "lab_reference": {
+        "range_raw": "20 - 30",
+        "low": 20.0,
+        "high": 30.0,
+        "rating_raw": null,
+        "rating": null,
+        "bar": {
+          "label": "good",
+          "level": "optimum",
+          "position": null,
+          "measured_label": null,
+          "neighbour_label": null,
+          "status": "image_only"
+        }
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.466,
+          0.414,
+          0.481,
+          0.424
+        ],
+        "quote": "24",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m8",
+      "analyte": "P",
+      "analyte_label": "P-plant available",
+      "pool": "plant_available",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "3,9",
+        "number": 3.9,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "kg P/ha",
+        "normalized": "kg/ha"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": "2,6 - 4,3",
+        "low": 2.6,
+        "high": 4.3,
+        "rating_raw": null,
+        "rating": null,
+        "bar": {
+          "label": "good",
+          "level": "optimum",
+          "position": null,
+          "measured_label": null,
+          "neighbour_label": null,
+          "status": "image_only"
+        }
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.469,
+          0.432,
+          0.487,
+          0.443
+        ],
+        "quote": "3,9",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m9",
+      "analyte": "P",
+      "analyte_label": "P-soil stock",
+      "pool": "soil_stock",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "250",
+        "number": 250.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "kg P/ha",
+        "normalized": "kg/ha"
+      },
+      "kind": "derived",
+      "lab_reference": {
+        "range_raw": "220 - 285",
+        "low": 220.0,
+        "high": 285.0,
+        "rating_raw": null,
+        "rating": null,
+        "bar": {
+          "label": "good",
+          "level": "optimum",
+          "position": null,
+          "measured_label": null,
+          "neighbour_label": null,
+          "status": "image_only"
+        }
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.469,
+          0.442,
+          0.487,
+          0.452
+        ],
+        "quote": "250",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m10",
+      "analyte": "K",
+      "analyte_label": "K-plant available",
+      "pool": "plant_available",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "225",
+        "number": 225.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "kg K/ha",
+        "normalized": "kg/ha"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": "100 - 160",
+        "low": 100.0,
+        "high": 160.0,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.47,
+          0.461,
+          0.491,
+          0.471
+        ],
+        "quote": "225",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m11",
+      "analyte": "K",
+      "analyte_label": "K-soil stock",
+      "pool": "soil_stock",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "225",
+        "number": 225.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "kg K/ha",
+        "normalized": "kg/ha"
+      },
+      "kind": "derived",
+      "lab_reference": {
+        "range_raw": "565 - 940",
+        "low": 565.0,
+        "high": 940.0,
+        "rating_raw": null,
+        "rating": null,
+        "bar": {
+          "label": "low",
+          "level": "very_low",
+          "position": null,
+          "measured_label": null,
+          "neighbour_label": null,
+          "status": "image_only"
+        }
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.47,
+          0.47,
+          0.491,
+          0.48
+        ],
+        "quote": "225",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m12",
+      "analyte": "Ca",
+      "analyte_label": "Ca-plant available",
+      "pool": "plant_available",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "220",
+        "number": 220.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "kg Ca/ha",
+        "normalized": "kg/ha"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": "105 - 240",
+        "low": 105.0,
+        "high": 240.0,
+        "rating_raw": null,
+        "rating": null,
+        "bar": {
+          "label": "good",
+          "level": "optimum",
+          "position": null,
+          "measured_label": null,
+          "neighbour_label": null,
+          "status": "image_only"
+        }
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.473,
+          0.489,
+          0.492,
+          0.499
+        ],
+        "quote": "220",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m13",
+      "analyte": "Ca",
+      "analyte_label": "Ca-soil stock",
+      "pool": "soil_stock",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "6430",
+        "number": 6430.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "kg Ca/ha",
+        "normalized": "kg/ha"
+      },
+      "kind": "derived",
+      "lab_reference": {
+        "range_raw": "5740 - 7305",
+        "low": 5740.0,
+        "high": 7305.0,
+        "rating_raw": null,
+        "rating": null,
+        "bar": {
+          "label": "good",
+          "level": "optimum",
+          "position": null,
+          "measured_label": null,
+          "neighbour_label": null,
+          "status": "image_only"
+        }
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.473,
+          0.498,
+          0.495,
+          0.509
+        ],
+        "quote": "6430",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m14",
+      "analyte": "Mg",
+      "analyte_label": "Mg-plant available",
+      "pool": "plant_available",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "615",
+        "number": 615.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "kg Mg/ha",
+        "normalized": "kg/ha"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": "100 - 160",
+        "low": 100.0,
+        "high": 160.0,
+        "rating_raw": null,
+        "rating": null,
+        "bar": {
+          "label": "high",
+          "level": "very_high",
+          "position": null,
+          "measured_label": null,
+          "neighbour_label": null,
+          "status": "image_only"
+        }
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.476,
+          0.517,
+          0.495,
+          0.527
+        ],
+        "quote": "615",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m15",
+      "analyte": "Mg",
+      "analyte_label": "Mg-soil stock",
+      "pool": "soil_stock",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "515",
+        "number": 515.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "kg Mg/ha",
+        "normalized": "kg/ha"
+      },
+      "kind": "derived",
+      "lab_reference": {
+        "range_raw": "260 - 435",
+        "low": 260.0,
+        "high": 435.0,
+        "rating_raw": null,
+        "rating": null,
+        "bar": {
+          "label": "rath.high",
+          "level": "high",
+          "position": null,
+          "measured_label": null,
+          "neighbour_label": null,
+          "status": "image_only"
+        }
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.476,
+          0.527,
+          0.495,
+          0.537
+        ],
+        "quote": "515",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m16",
+      "analyte": "Na",
+      "analyte_label": "Na-plant available",
+      "pool": "plant_available",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "265",
+        "number": 265.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "kg Na/ha",
+        "normalized": "kg/ha"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": "22 - 43",
+        "low": 22.0,
+        "high": 43.0,
+        "rating_raw": null,
+        "rating": null,
+        "bar": {
+          "label": "high",
+          "level": "very_high",
+          "position": null,
+          "measured_label": null,
+          "neighbour_label": null,
+          "status": "image_only"
+        }
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.477,
+          0.546,
+          0.497,
+          0.557
+        ],
+        "quote": "265",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m17",
+      "analyte": "Na",
+      "analyte_label": "Na-soil stock",
+      "pool": "soil_stock",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "218",
+        "number": 218.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "kg Na/ha",
+        "normalized": "kg/ha"
+      },
+      "kind": "derived",
+      "lab_reference": {
+        "range_raw": "24 - 43",
+        "low": 24.0,
+        "high": 43.0,
+        "rating_raw": null,
+        "rating": null,
+        "bar": {
+          "label": "high",
+          "level": "very_high",
+          "position": null,
+          "measured_label": null,
+          "neighbour_label": null,
+          "status": "image_only"
+        }
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.477,
+          0.555,
+          0.497,
+          0.566
+        ],
+        "quote": "218",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m18",
+      "analyte": "Si",
+      "analyte_label": "Si-plant available",
+      "pool": "plant_available",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "188810",
+        "number": 188810.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "g Si/ha",
+        "normalized": "g/ha"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": "8630 - 37410",
+        "low": 8630.0,
+        "high": 37410.0,
+        "rating_raw": null,
+        "rating": null,
+        "bar": {
+          "label": "high",
+          "level": "very_high",
+          "position": null,
+          "measured_label": null,
+          "neighbour_label": null,
+          "status": "image_only"
+        }
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.478,
+          0.574,
+          0.517,
+          0.585
+        ],
+        "quote": "188810",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m19",
+      "analyte": "Fe",
+      "analyte_label": "Fe-plant available",
+      "pool": "plant_available",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "6580",
+        "number": 6580.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "g Fe/ha",
+        "normalized": "g/ha"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": "3600 - 6480",
+        "low": 3600.0,
+        "high": 6480.0,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.479,
+          0.584,
+          0.505,
+          0.595
+        ],
+        "quote": "6580",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m20",
+      "analyte": "Zn",
+      "analyte_label": "Zn-plant available",
+      "pool": "plant_available",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "< 140",
+        "number": 140.0,
+        "qualifier": "<",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "g Zn/ha",
+        "normalized": "g/ha"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": "720 - 1080",
+        "low": 720.0,
+        "high": 1080.0,
+        "rating_raw": null,
+        "rating": null,
+        "bar": {
+          "label": "low",
+          "level": "very_low",
+          "position": null,
+          "measured_label": null,
+          "neighbour_label": null,
+          "status": "image_only"
+        }
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.48,
+          0.594,
+          0.509,
+          0.605
+        ],
+        "quote": "< 140",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m21",
+      "analyte": "Mn",
+      "analyte_label": "Mn-plant available",
+      "pool": "plant_available",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "< 370",
+        "number": 370.0,
+        "qualifier": "<",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "g Mn/ha",
+        "normalized": "g/ha"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": "1440 - 1870",
+        "low": 1440.0,
+        "high": 1870.0,
+        "rating_raw": null,
+        "rating": null,
+        "bar": {
+          "label": "low",
+          "level": "very_low",
+          "position": null,
+          "measured_label": null,
+          "neighbour_label": null,
+          "status": "image_only"
+        }
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.48,
+          0.603,
+          0.509,
+          0.615
+        ],
+        "quote": "< 370",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m22",
+      "analyte": "Cu",
+      "analyte_label": "Cu-plant available",
+      "pool": "plant_available",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "65",
+        "number": 65.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "g Cu/ha",
+        "normalized": "g/ha"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": "60 - 95",
+        "low": 60.0,
+        "high": 95.0,
+        "rating_raw": null,
+        "rating": null,
+        "bar": {
+          "label": "good",
+          "level": "optimum",
+          "position": null,
+          "measured_label": null,
+          "neighbour_label": null,
+          "status": "image_only"
+        }
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.481,
+          0.613,
+          0.494,
+          0.624
+        ],
+        "quote": "65",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m23",
+      "analyte": "Co",
+      "analyte_label": "Co-plant available",
+      "pool": "plant_available",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "10",
+        "number": 10.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "g Co/ha",
+        "normalized": "g/ha"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": "5 - 10",
+        "low": 5.0,
+        "high": 10.0,
+        "rating_raw": null,
+        "rating": null,
+        "bar": {
+          "label": "good",
+          "level": "optimum",
+          "position": null,
+          "measured_label": null,
+          "neighbour_label": null,
+          "status": "image_only"
+        }
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.481,
+          0.623,
+          0.494,
+          0.633
+        ],
+        "quote": "10",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m24",
+      "analyte": "B",
+      "analyte_label": "B-plant available",
+      "pool": "extractable",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "1485",
+        "number": 1485.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "g B/ha",
+        "normalized": "g/ha"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": "230 - 315",
+        "low": 230.0,
+        "high": 315.0,
+        "rating_raw": null,
+        "rating": null,
+        "bar": {
+          "label": "high",
+          "level": "very_high",
+          "position": null,
+          "measured_label": null,
+          "neighbour_label": null,
+          "status": "image_only"
+        }
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.481,
+          0.633,
+          0.503,
+          0.644
+        ],
+        "quote": "1485",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m25",
+      "analyte": "Mo",
+      "analyte_label": "Mo-plant available",
+      "pool": "plant_available",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "20",
+        "number": 20.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "g Mo/ha",
+        "normalized": "g/ha"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": "140 - 7200",
+        "low": 140.0,
+        "high": 7200.0,
+        "rating_raw": null,
+        "rating": null,
+        "bar": {
+          "label": "low",
+          "level": "very_low",
+          "position": null,
+          "measured_label": null,
+          "neighbour_label": null,
+          "status": "image_only"
+        }
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.482,
+          0.642,
+          0.495,
+          0.653
+        ],
+        "quote": "20",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m26",
+      "analyte": "Se",
+      "analyte_label": "Se-plant available",
+      "pool": "plant_available",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "7,1",
+        "number": 7.1,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "g Se/ha",
+        "normalized": "g/ha"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": "5,0 - 6,5",
+        "low": 5.0,
+        "high": 6.5,
+        "rating_raw": null,
+        "rating": null,
+        "bar": {
+          "label": "rath.high",
+          "level": "high",
+          "position": null,
+          "measured_label": null,
+          "neighbour_label": null,
+          "status": "image_only"
+        }
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.482,
+          0.652,
+          0.499,
+          0.662
+        ],
+        "quote": "7,1",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m27",
+      "analyte": "pH",
+      "analyte_label": "Acidity (pH)",
+      "pool": "other",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "6,8",
+        "number": 6.8,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": null,
+        "normalized": "1"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": "> 6,4",
+        "low": 6.4,
+        "high": null,
+        "rating_raw": null,
+        "rating": null,
+        "bar": {
+          "label": "good",
+          "level": "optimum",
+          "position": null,
+          "measured_label": null,
+          "neighbour_label": null,
+          "status": "image_only"
+        }
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.483,
+          0.671,
+          0.5,
+          0.681
+        ],
+        "quote": "6,8",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m28",
+      "analyte": "OC",
+      "analyte_label": "C-organic",
+      "pool": "total",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "1,03",
+        "number": 1.03,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "%",
+        "normalized": "%"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": null,
+        "low": null,
+        "high": null,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.485,
+          0.69,
+          0.507,
+          0.7
+        ],
+        "quote": "1,03",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m29",
+      "analyte": "OM",
+      "analyte_label": "Organic matter",
+      "pool": "total",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "2,6",
+        "number": 2.6,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "%",
+        "normalized": "%"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": null,
+        "low": null,
+        "high": null,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.485,
+          0.7,
+          0.502,
+          0.71
+        ],
+        "quote": "2,6",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m30",
+      "analyte": "SOC_SOM_ratio",
+      "analyte_label": "SOC/SOM ratio",
+      "pool": "ratio",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "0,40",
+        "number": 0.4,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": null,
+        "normalized": "1"
+      },
+      "kind": "derived",
+      "lab_reference": {
+        "range_raw": "0,45 - 0,55",
+        "low": 0.45,
+        "high": 0.55,
+        "rating_raw": null,
+        "rating": null,
+        "bar": {
+          "label": "rath.low",
+          "level": "low",
+          "position": null,
+          "measured_label": null,
+          "neighbour_label": null,
+          "status": "image_only"
+        }
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.485,
+          0.709,
+          0.505,
+          0.72
+        ],
+        "quote": "0,40",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m31",
+      "analyte": "CaCO3_total",
+      "analyte_label": "Carbonate lime",
+      "pool": "total",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "3,7",
+        "number": 3.7,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "%",
+        "normalized": "%"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": "2,0 - 3,0",
+        "low": 2.0,
+        "high": 3.0,
+        "rating_raw": null,
+        "rating": null,
+        "bar": {
+          "label": "rath.high",
+          "level": "high",
+          "position": null,
+          "measured_label": null,
+          "neighbour_label": null,
+          "status": "image_only"
+        }
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.487,
+          0.728,
+          0.503,
+          0.739
+        ],
+        "quote": "3,7",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m32",
+      "analyte": "clay",
+      "analyte_label": "Clay (<2 µm)",
+      "pool": "physical",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "30",
+        "number": 30.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "%",
+        "normalized": "%"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": null,
+        "low": null,
+        "high": null,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.488,
+          0.748,
+          0.501,
+          0.758
+        ],
+        "quote": "30",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m33",
+      "analyte": "silt",
+      "analyte_label": "Silt (2-50 µm)",
+      "pool": "physical",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "53",
+        "number": 53.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "%",
+        "normalized": "%"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": null,
+        "low": null,
+        "high": null,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.488,
+          0.757,
+          0.501,
+          0.768
+        ],
+        "quote": "53",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m34",
+      "analyte": "sand",
+      "analyte_label": "Sand (>50 µm)",
+      "pool": "physical",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "11",
+        "number": 11.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "%",
+        "normalized": "%"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": null,
+        "low": null,
+        "high": null,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.488,
+          0.767,
+          0.501,
+          0.777
+        ],
+        "quote": "11",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m35",
+      "analyte": "fraction_lt16um",
+      "analyte_label": "<16 µm",
+      "pool": "physical",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "46",
+        "number": 46.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "%",
+        "normalized": "%"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": null,
+        "low": null,
+        "high": null,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.488,
+          0.777,
+          0.501,
+          0.787
+        ],
+        "quote": "46",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m36",
+      "analyte": "CEC",
+      "analyte_label": "Cation Exch. Cap.(CEC)",
+      "pool": "other",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "263",
+        "number": 263.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "mmol+/kg",
+        "normalized": "mmol(+)/kg"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": "> 224",
+        "low": 224.0,
+        "high": null,
+        "rating_raw": null,
+        "rating": null,
+        "bar": {
+          "label": "good",
+          "level": "optimum",
+          "position": null,
+          "measured_label": null,
+          "neighbour_label": null,
+          "status": "image_only"
+        }
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.491,
+          0.796,
+          0.511,
+          0.807
+        ],
+        "quote": "263",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m37",
+      "analyte": "base_saturation",
+      "analyte_label": "CEC-saturation",
+      "pool": "saturation",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "100",
+        "number": 100.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "%",
+        "normalized": "%"
+      },
+      "kind": "derived",
+      "lab_reference": {
+        "range_raw": "> 95",
+        "low": 95.0,
+        "high": null,
+        "rating_raw": null,
+        "rating": null,
+        "bar": {
+          "label": "good",
+          "level": "optimum",
+          "position": null,
+          "measured_label": null,
+          "neighbour_label": null,
+          "status": "image_only"
+        }
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.491,
+          0.806,
+          0.509,
+          0.816
+        ],
+        "quote": "100",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m38",
+      "analyte": "Ca",
+      "analyte_label": "Ca-saturation",
+      "pool": "saturation",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "85",
+        "number": 85.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "%",
+        "normalized": "%"
+      },
+      "kind": "derived",
+      "lab_reference": {
+        "range_raw": "80 - 90",
+        "low": 80.0,
+        "high": 90.0,
+        "rating_raw": null,
+        "rating": null,
+        "bar": {
+          "label": "good",
+          "level": "optimum",
+          "position": null,
+          "measured_label": null,
+          "neighbour_label": null,
+          "status": "image_only"
+        }
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.492,
+          0.816,
+          0.506,
+          0.826
+        ],
+        "quote": "85",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m39",
+      "analyte": "Mg",
+      "analyte_label": "Mg-saturation",
+      "pool": "saturation",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "11",
+        "number": 11.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "%",
+        "normalized": "%"
+      },
+      "kind": "derived",
+      "lab_reference": {
+        "range_raw": "6,0 - 10",
+        "low": 6.0,
+        "high": 10.0,
+        "rating_raw": null,
+        "rating": null,
+        "bar": {
+          "label": "rath.high",
+          "level": "high",
+          "position": null,
+          "measured_label": null,
+          "neighbour_label": null,
+          "status": "image_only"
+        }
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.492,
+          0.825,
+          0.506,
+          0.836
+        ],
+        "quote": "11",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m40",
+      "analyte": "K",
+      "analyte_label": "K-saturation",
+      "pool": "saturation",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "1,5",
+        "number": 1.5,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "%",
+        "normalized": "%"
+      },
+      "kind": "derived",
+      "lab_reference": {
+        "range_raw": "2,0 - 4,0",
+        "low": 2.0,
+        "high": 4.0,
+        "rating_raw": null,
+        "rating": null,
+        "bar": {
+          "label": "rath.low",
+          "level": "low",
+          "position": null,
+          "measured_label": null,
+          "neighbour_label": null,
+          "status": "image_only"
+        }
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.492,
+          0.835,
+          0.508,
+          0.846
+        ],
+        "quote": "1,5",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m41",
+      "analyte": "Na",
+      "analyte_label": "Na-saturation",
+      "pool": "saturation",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "2,5",
+        "number": 2.5,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "%",
+        "normalized": "%"
+      },
+      "kind": "derived",
+      "lab_reference": {
+        "range_raw": "1,0 - 1,5",
+        "low": 1.0,
+        "high": 1.5,
+        "rating_raw": null,
+        "rating": null,
+        "bar": {
+          "label": "rath.high",
+          "level": "high",
+          "position": null,
+          "measured_label": null,
+          "neighbour_label": null,
+          "status": "image_only"
+        }
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.493,
+          0.845,
+          0.509,
+          0.855
+        ],
+        "quote": "2,5",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m42",
+      "analyte": "H",
+      "analyte_label": "H-saturation",
+      "pool": "saturation",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "< 0,1",
+        "number": 0.1,
+        "qualifier": "<",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "%",
+        "normalized": "%"
+      },
+      "kind": "derived",
+      "lab_reference": {
+        "range_raw": "< 1,0",
+        "low": null,
+        "high": 1.0,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.493,
+          0.855,
+          0.52,
+          0.865
+        ],
+        "quote": "< 0,1",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m43",
+      "analyte": "Al",
+      "analyte_label": "Al-saturation",
+      "pool": "saturation",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "< 0,1",
+        "number": 0.1,
+        "qualifier": "<",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "%",
+        "normalized": "%"
+      },
+      "kind": "derived",
+      "lab_reference": {
+        "range_raw": "< 1,0",
+        "low": null,
+        "high": 1.0,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.494,
+          0.864,
+          0.521,
+          0.875
+        ],
+        "quote": "< 0,1",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    }
+  ],
+  "advice": [],
+  "issues": [
+    {
+      "severity": "warning",
+      "code": "texture_sum",
+      "message": "sand+silt+clay = 94 % on page 1",
+      "refs": [
+        "m32",
+        "m33",
+        "m34"
+      ]
+    }
+  ],
+  "run": {
+    "model": "claude-sonnet-5-5",
+    "effort": "high",
+    "method": "vision",
+    "input_tokens": 6903,
+    "output_tokens": 17912,
+    "cost_usd": 0.19292600000000001,
+    "seconds": 107.92,
+    "fallback_used": false
+  }
+}

@@ -1,0 +1,1589 @@
+{
+ "doc": "eurofins-2024-a6",
+ "decimal_separator": ",",
+ "report": {
+  "lab_name": "Eurofins Agro Testing Wageningen BV",
+  "language": "en",
+  "lab_sample_id": "501557/006515093",
+  "sampling_date": "2024-11-07",
+  "depth_cm": [
+   20,
+   30
+  ]
+ },
+ "measurements": [
+  {
+   "page": 1,
+   "label": "Total N stock",
+   "analyte": "N",
+   "pool": "soil_stock",
+   "method": null,
+   "kind": "derived",
+   "value": "1320",
+   "unit": "kg/ha",
+   "expressed_as": null,
+   "optional": false,
+   "bar": [
+    "good"
+   ]
+  },
+  {
+   "page": 1,
+   "label": "C/N ratio",
+   "analyte": "CN_ratio",
+   "pool": "ratio",
+   "method": null,
+   "kind": "derived",
+   "value": "11",
+   "unit": "1",
+   "expressed_as": null,
+   "optional": false,
+   "bar": [
+    "rath.low"
+   ]
+  },
+  {
+   "page": 1,
+   "label": "N-supplying capacity",
+   "analyte": "N",
+   "pool": "supplying_capacity",
+   "method": null,
+   "kind": "derived",
+   "value": "25",
+   "unit": "kg/ha",
+   "expressed_as": null,
+   "optional": false,
+   "bar": [
+    "low"
+   ]
+  },
+  {
+   "page": 1,
+   "label": "S-plant available",
+   "analyte": "S",
+   "pool": "plant_available",
+   "method": null,
+   "kind": "derived",
+   "value": "50",
+   "unit": "kg/ha",
+   "expressed_as": null,
+   "optional": false,
+   "bar": [
+    "high"
+   ]
+  },
+  {
+   "page": 1,
+   "label": "Total S stock",
+   "analyte": "S",
+   "pool": "soil_stock",
+   "method": null,
+   "kind": "derived",
+   "value": "1020",
+   "unit": "kg/ha",
+   "expressed_as": null,
+   "optional": false,
+   "bar": [
+    "high"
+   ]
+  },
+  {
+   "page": 1,
+   "label": "C/S ratio",
+   "analyte": "CS_ratio",
+   "pool": "ratio",
+   "method": null,
+   "kind": "derived",
+   "value": "15",
+   "unit": "1",
+   "expressed_as": null,
+   "optional": false,
+   "bar": [
+    "low"
+   ]
+  },
+  {
+   "page": 1,
+   "label": "S-supplying capacity",
+   "analyte": "S",
+   "pool": "supplying_capacity",
+   "method": null,
+   "kind": "derived",
+   "value": "24",
+   "unit": "kg/ha",
+   "expressed_as": null,
+   "optional": false,
+   "bar": [
+    "good"
+   ]
+  },
+  {
+   "page": 1,
+   "label": "P-plant available",
+   "analyte": "P",
+   "pool": "plant_available",
+   "method": null,
+   "kind": "derived",
+   "value": "3,9",
+   "unit": "kg/ha",
+   "expressed_as": null,
+   "optional": false,
+   "bar": [
+    "good"
+   ]
+  },
+  {
+   "page": 1,
+   "label": "P-soil stock",
+   "analyte": "P",
+   "pool": "soil_stock",
+   "method": null,
+   "kind": "derived",
+   "value": "250",
+   "unit": "kg/ha",
+   "expressed_as": null,
+   "optional": false,
+   "bar": [
+    "good"
+   ]
+  },
+  {
+   "page": 1,
+   "label": "K-plant available",
+   "analyte": "K",
+   "pool": "plant_available",
+   "method": null,
+   "kind": "derived",
+   "value": "225",
+   "unit": "kg/ha",
+   "expressed_as": null,
+   "optional": false,
+   "bar": [
+    "rath.high",
+    "high"
+   ]
+  },
+  {
+   "page": 1,
+   "label": "K-soil stock",
+   "analyte": "K",
+   "pool": "soil_stock",
+   "method": null,
+   "kind": "derived",
+   "value": "225",
+   "unit": "kg/ha",
+   "expressed_as": null,
+   "optional": false,
+   "bar": [
+    "low"
+   ]
+  },
+  {
+   "page": 1,
+   "label": "Ca-plant available",
+   "analyte": "Ca",
+   "pool": "plant_available",
+   "method": null,
+   "kind": "derived",
+   "value": "220",
+   "unit": "kg/ha",
+   "expressed_as": null,
+   "optional": false,
+   "bar": [
+    "good"
+   ]
+  },
+  {
+   "page": 1,
+   "label": "Ca-soil stock",
+   "analyte": "Ca",
+   "pool": "soil_stock",
+   "method": null,
+   "kind": "derived",
+   "value": "6430",
+   "unit": "kg/ha",
+   "expressed_as": null,
+   "optional": false,
+   "bar": [
+    "good"
+   ]
+  },
+  {
+   "page": 1,
+   "label": "Mg-plant available",
+   "analyte": "Mg",
+   "pool": "plant_available",
+   "method": null,
+   "kind": "derived",
+   "value": "615",
+   "unit": "kg/ha",
+   "expressed_as": null,
+   "optional": false,
+   "bar": [
+    "high"
+   ]
+  },
+  {
+   "page": 1,
+   "label": "Mg-soil stock",
+   "analyte": "Mg",
+   "pool": "soil_stock",
+   "method": null,
+   "kind": "derived",
+   "value": "515",
+   "unit": "kg/ha",
+   "expressed_as": null,
+   "optional": false,
+   "bar": [
+    "rath.high",
+    "high"
+   ]
+  },
+  {
+   "page": 1,
+   "label": "Na-plant available",
+   "analyte": "Na",
+   "pool": "plant_available",
+   "method": null,
+   "kind": "derived",
+   "value": "265",
+   "unit": "kg/ha",
+   "expressed_as": null,
+   "optional": false,
+   "bar": [
+    "high"
+   ]
+  },
+  {
+   "page": 1,
+   "label": "Na-soil stock",
+   "analyte": "Na",
+   "pool": "soil_stock",
+   "method": null,
+   "kind": "derived",
+   "value": "218",
+   "unit": "kg/ha",
+   "expressed_as": null,
+   "optional": false,
+   "bar": [
+    "high"
+   ]
+  },
+  {
+   "page": 1,
+   "label": "Si-plant available",
+   "analyte": "Si",
+   "pool": "plant_available",
+   "method": null,
+   "kind": "derived",
+   "value": "188810",
+   "unit": "g/ha",
+   "expressed_as": null,
+   "optional": false,
+   "bar": [
+    "high"
+   ]
+  },
+  {
+   "page": 1,
+   "label": "Fe-plant available",
+   "analyte": "Fe",
+   "pool": "plant_available",
+   "method": null,
+   "kind": "derived",
+   "value": "6580",
+   "unit": "g/ha",
+   "expressed_as": null,
+   "optional": false,
+   "bar": [
+    "good",
+    "rath.high"
+   ]
+  },
+  {
+   "page": 1,
+   "label": "Zn-plant available",
+   "analyte": "Zn",
+   "pool": "plant_available",
+   "method": null,
+   "kind": "derived",
+   "value": "< 140",
+   "unit": "g/ha",
+   "expressed_as": null,
+   "optional": false,
+   "bar": [
+    "low"
+   ]
+  },
+  {
+   "page": 1,
+   "label": "Mn-plant available",
+   "analyte": "Mn",
+   "pool": "plant_available",
+   "method": null,
+   "kind": "derived",
+   "value": "< 370",
+   "unit": "g/ha",
+   "expressed_as": null,
+   "optional": false,
+   "bar": [
+    "low"
+   ]
+  },
+  {
+   "page": 1,
+   "label": "Cu-plant available",
+   "analyte": "Cu",
+   "pool": "plant_available",
+   "method": null,
+   "kind": "derived",
+   "value": "65",
+   "unit": "g/ha",
+   "expressed_as": null,
+   "optional": false,
+   "bar": [
+    "good"
+   ]
+  },
+  {
+   "page": 1,
+   "label": "Co-plant available",
+   "analyte": "Co",
+   "pool": "plant_available",
+   "method": null,
+   "kind": "derived",
+   "value": "10",
+   "unit": "g/ha",
+   "expressed_as": null,
+   "optional": false,
+   "bar": [
+    "good"
+   ]
+  },
+  {
+   "page": 1,
+   "label": "B-plant available",
+   "analyte": "B",
+   "pool": "plant_available",
+   "method": null,
+   "kind": "derived",
+   "value": "1485",
+   "unit": "g/ha",
+   "expressed_as": null,
+   "optional": false,
+   "bar": [
+    "high"
+   ]
+  },
+  {
+   "page": 1,
+   "label": "Mo-plant available",
+   "analyte": "Mo",
+   "pool": "plant_available",
+   "method": null,
+   "kind": "derived",
+   "value": "20",
+   "unit": "g/ha",
+   "expressed_as": null,
+   "optional": false,
+   "bar": [
+    "low"
+   ]
+  },
+  {
+   "page": 1,
+   "label": "Se-plant available",
+   "analyte": "Se",
+   "pool": "plant_available",
+   "method": null,
+   "kind": "derived",
+   "value": "7,1",
+   "unit": "g/ha",
+   "expressed_as": null,
+   "optional": false,
+   "bar": [
+    "rath.high"
+   ]
+  },
+  {
+   "page": 1,
+   "label": "Acidity (pH)",
+   "analyte": "pH",
+   "pool": "other",
+   "method": null,
+   "kind": "derived",
+   "value": "6,8",
+   "unit": "1",
+   "expressed_as": null,
+   "optional": false,
+   "bar": [
+    "good"
+   ]
+  },
+  {
+   "page": 1,
+   "label": "C-organic",
+   "analyte": "OC",
+   "pool": "total",
+   "method": null,
+   "kind": "derived",
+   "value": "1,03",
+   "unit": "%",
+   "expressed_as": null,
+   "optional": false
+  },
+  {
+   "page": 1,
+   "label": "Organic matter",
+   "analyte": "OM",
+   "pool": "total",
+   "method": null,
+   "kind": "derived",
+   "value": "2,6",
+   "unit": "%",
+   "expressed_as": null,
+   "optional": false
+  },
+  {
+   "page": 1,
+   "label": "SOC/SOM ratio",
+   "analyte": "SOC_SOM_ratio",
+   "pool": "ratio",
+   "method": null,
+   "kind": "derived",
+   "value": "0,40",
+   "unit": "1",
+   "expressed_as": null,
+   "optional": false,
+   "bar": [
+    "rath.low"
+   ]
+  },
+  {
+   "page": 1,
+   "label": "Carbonate lime",
+   "analyte": "CaCO3_total",
+   "pool": "total",
+   "method": null,
+   "kind": "derived",
+   "value": "3,7",
+   "unit": "%",
+   "expressed_as": null,
+   "optional": false,
+   "bar": [
+    "rath.high"
+   ]
+  },
+  {
+   "page": 1,
+   "label": "Clay (<2 µm)",
+   "analyte": "clay",
+   "pool": "physical",
+   "method": null,
+   "kind": "derived",
+   "value": "30",
+   "unit": "%",
+   "expressed_as": null,
+   "optional": false
+  },
+  {
+   "page": 1,
+   "label": "Silt (2-50 µm)",
+   "analyte": "silt",
+   "pool": "physical",
+   "method": null,
+   "kind": "derived",
+   "value": "53",
+   "unit": "%",
+   "expressed_as": null,
+   "optional": false
+  },
+  {
+   "page": 1,
+   "label": "Sand (>50 µm)",
+   "analyte": "sand",
+   "pool": "physical",
+   "method": null,
+   "kind": "derived",
+   "value": "11",
+   "unit": "%",
+   "expressed_as": null,
+   "optional": false
+  },
+  {
+   "page": 1,
+   "label": "<16 µm",
+   "analyte": "fraction_lt16um",
+   "pool": "physical",
+   "method": null,
+   "kind": "derived",
+   "value": "46",
+   "unit": "%",
+   "expressed_as": null,
+   "optional": false
+  },
+  {
+   "page": 1,
+   "label": "Cation Exch. Cap.(CEC)",
+   "analyte": "CEC",
+   "pool": "other",
+   "method": null,
+   "kind": "derived",
+   "value": "263",
+   "unit": "mmol(+)/kg",
+   "expressed_as": null,
+   "optional": false,
+   "bar": [
+    "good"
+   ]
+  },
+  {
+   "page": 1,
+   "label": "CEC-saturation",
+   "analyte": "base_saturation",
+   "pool": "saturation",
+   "method": null,
+   "kind": "derived",
+   "value": "100",
+   "unit": "%",
+   "expressed_as": null,
+   "optional": false,
+   "bar": [
+    "good"
+   ]
+  },
+  {
+   "page": 1,
+   "label": "Ca-saturation",
+   "analyte": "Ca",
+   "pool": "saturation",
+   "method": null,
+   "kind": "derived",
+   "value": "85",
+   "unit": "%",
+   "expressed_as": null,
+   "optional": false,
+   "bar": [
+    "good"
+   ]
+  },
+  {
+   "page": 1,
+   "label": "Mg-saturation",
+   "analyte": "Mg",
+   "pool": "saturation",
+   "method": null,
+   "kind": "derived",
+   "value": "11",
+   "unit": "%",
+   "expressed_as": null,
+   "optional": false,
+   "bar": [
+    "rath.high"
+   ]
+  },
+  {
+   "page": 1,
+   "label": "K-saturation",
+   "analyte": "K",
+   "pool": "saturation",
+   "method": null,
+   "kind": "derived",
+   "value": "1,5",
+   "unit": "%",
+   "expressed_as": null,
+   "optional": false,
+   "bar": [
+    "rath.low"
+   ]
+  },
+  {
+   "page": 1,
+   "label": "Na-saturation",
+   "analyte": "Na",
+   "pool": "saturation",
+   "method": null,
+   "kind": "derived",
+   "value": "2,5",
+   "unit": "%",
+   "expressed_as": null,
+   "optional": false,
+   "bar": [
+    "rath.high"
+   ]
+  },
+  {
+   "page": 1,
+   "label": "H-saturation",
+   "analyte": "H",
+   "pool": "saturation",
+   "method": null,
+   "kind": "derived",
+   "value": "< 0,1",
+   "unit": "%",
+   "expressed_as": null,
+   "optional": false
+  },
+  {
+   "page": 1,
+   "label": "Al-saturation",
+   "analyte": "Al",
+   "pool": "saturation",
+   "method": null,
+   "kind": "derived",
+   "value": "< 0,1",
+   "unit": "%",
+   "expressed_as": null,
+   "optional": false
+  },
+  {
+   "page": 2,
+   "label": "Soil crumbling",
+   "analyte": "crumbling_score",
+   "pool": "physical",
+   "method": null,
+   "kind": "derived",
+   "value": "5,1",
+   "unit": "1",
+   "expressed_as": null,
+   "optional": false,
+   "bar": [
+    "rath.low"
+   ]
+  },
+  {
+   "page": 2,
+   "label": "Soil slaking",
+   "analyte": "slaking_score",
+   "pool": "physical",
+   "method": null,
+   "kind": "derived",
+   "value": "6,4",
+   "unit": "1",
+   "expressed_as": null,
+   "optional": false,
+   "bar": [
+    "good"
+   ]
+  },
+  {
+   "page": 2,
+   "label": "Risk of wind erosion",
+   "analyte": "wind_erosion_risk",
+   "pool": "physical",
+   "method": null,
+   "kind": "derived",
+   "value": "9,2",
+   "unit": "1",
+   "expressed_as": null,
+   "optional": false,
+   "bar": [
+    "very good"
+   ]
+  },
+  {
+   "page": 2,
+   "label": "Moisture retention cap.",
+   "analyte": "plant_available_water",
+   "pool": "physical",
+   "method": null,
+   "kind": "derived",
+   "value": "17",
+   "unit": "mm",
+   "expressed_as": null,
+   "optional": false
+  },
+  {
+   "page": 2,
+   "label": "Microbial biomass",
+   "analyte": "microbial_biomass",
+   "pool": "biological",
+   "method": null,
+   "kind": "derived",
+   "value": "586",
+   "unit": "mg/kg",
+   "expressed_as": null,
+   "optional": false,
+   "bar": [
+    "high"
+   ]
+  },
+  {
+   "page": 2,
+   "label": "Microbial activity",
+   "analyte": "microbial_activity",
+   "pool": "biological",
+   "method": null,
+   "kind": "derived",
+   "value": "< 1",
+   "unit": "mg/kg",
+   "expressed_as": null,
+   "optional": false,
+   "bar": [
+    "low"
+   ]
+  },
+  {
+   "page": 2,
+   "label": "Fungal/bacterial ratio",
+   "analyte": "fungal_bacterial_ratio",
+   "pool": "ratio",
+   "method": null,
+   "kind": "derived",
+   "value": "0,8",
+   "unit": "1",
+   "expressed_as": null,
+   "optional": false,
+   "bar": [
+    "good"
+   ]
+  },
+  {
+   "page": 4,
+   "label": "P-supplying capacity is 15",
+   "analyte": "P",
+   "pool": "supplying_capacity",
+   "method": null,
+   "kind": "derived",
+   "value": "15",
+   "unit": "1",
+   "expressed_as": null,
+   "optional": true
+  },
+  {
+   "page": 5,
+   "label": "Organic matter (balance figure)",
+   "analyte": "OM",
+   "pool": "total",
+   "method": null,
+   "kind": "derived",
+   "value": "2,6",
+   "unit": "%",
+   "expressed_as": null,
+   "optional": true
+  },
+  {
+   "page": 5,
+   "label": "Stock of organic matter (figure)",
+   "analyte": "OM",
+   "pool": "soil_stock",
+   "method": null,
+   "kind": "derived",
+   "value": "36245",
+   "unit": "kg/ha",
+   "expressed_as": null,
+   "optional": true
+  },
+  {
+   "page": 5,
+   "label": "Yearly breakdown rate",
+   "analyte": "OM_breakdown_rate",
+   "pool": "other",
+   "method": null,
+   "kind": "derived",
+   "value": "3,1",
+   "unit": "%",
+   "expressed_as": null,
+   "optional": true
+  },
+  {
+   "page": 6,
+   "label": "Plant available water in sampled layer",
+   "analyte": "plant_available_water",
+   "pool": "physical",
+   "method": null,
+   "kind": "derived",
+   "value": "17",
+   "unit": "mm",
+   "expressed_as": null,
+   "optional": true
+  },
+  {
+   "page": 6,
+   "label": "Field capacity (pF 2,0)",
+   "analyte": "field_capacity",
+   "pool": "physical",
+   "method": null,
+   "kind": "derived",
+   "value": "37,1",
+   "unit": "%",
+   "expressed_as": null,
+   "optional": true
+  },
+  {
+   "page": 6,
+   "label": "Irrigation point (pF 3,3)",
+   "analyte": "irrigation_point",
+   "pool": "physical",
+   "method": null,
+   "kind": "derived",
+   "value": "26,0",
+   "unit": "%",
+   "expressed_as": null,
+   "optional": true
+  },
+  {
+   "page": 6,
+   "label": "Wilting point (pF 4,2)",
+   "analyte": "wilting_point",
+   "pool": "physical",
+   "method": null,
+   "kind": "derived",
+   "value": "19,9",
+   "unit": "%",
+   "expressed_as": null,
+   "optional": true
+  },
+  {
+   "page": 7,
+   "label": "Total nitrogen stock",
+   "analyte": "N",
+   "pool": "total",
+   "method": "nirs",
+   "kind": "measured",
+   "value": "920",
+   "unit": "mg/kg",
+   "expressed_as": null,
+   "optional": false
+  },
+  {
+   "page": 7,
+   "label": "S-plant available",
+   "analyte": "S",
+   "pool": "plant_available",
+   "method": "cacl2",
+   "kind": "measured",
+   "value": "34,6",
+   "unit": "mg/kg",
+   "expressed_as": null,
+   "optional": false
+  },
+  {
+   "page": 7,
+   "label": "Total sulphur stock",
+   "analyte": "S",
+   "pool": "total",
+   "method": "nirs",
+   "kind": "measured",
+   "value": "710",
+   "unit": "mg/kg",
+   "expressed_as": null,
+   "optional": false
+  },
+  {
+   "page": 7,
+   "label": "P-plant available",
+   "analyte": "P",
+   "pool": "plant_available",
+   "method": "cacl2",
+   "kind": "measured",
+   "value": "2,7",
+   "unit": "mg/kg",
+   "expressed_as": null,
+   "optional": false
+  },
+  {
+   "page": 7,
+   "label": "P-soil stock (mg P2O5/100 g)",
+   "analyte": "P",
+   "pool": "soil_stock",
+   "method": "other",
+   "kind": "measured",
+   "value": "40",
+   "unit": "mg/100g",
+   "expressed_as": "P2O5",
+   "optional": false
+  },
+  {
+   "page": 7,
+   "label": "P-soil stock (mg P/100 g)",
+   "analyte": "P",
+   "pool": "soil_stock",
+   "method": "other",
+   "kind": "measured",
+   "value": "17",
+   "unit": "mg/100g",
+   "expressed_as": null,
+   "optional": false
+  },
+  {
+   "page": 7,
+   "label": "K-plant available",
+   "analyte": "K",
+   "pool": "plant_available",
+   "method": "cacl2",
+   "kind": "measured",
+   "value": "157",
+   "unit": "mg/kg",
+   "expressed_as": null,
+   "optional": false
+  },
+  {
+   "page": 7,
+   "label": "K-soil stock",
+   "analyte": "K",
+   "pool": "soil_stock",
+   "method": "nirs",
+   "kind": "measured",
+   "value": "4,0",
+   "unit": "mmol(+)/kg",
+   "expressed_as": null,
+   "optional": false
+  },
+  {
+   "page": 7,
+   "label": "Ca-plant available",
+   "analyte": "Ca",
+   "pool": "plant_available",
+   "method": "nirs",
+   "kind": "measured",
+   "value": "1,9",
+   "unit": "mmol/l",
+   "expressed_as": null,
+   "optional": false
+  },
+  {
+   "page": 7,
+   "label": "Ca-soil stock",
+   "analyte": "Ca",
+   "pool": "soil_stock",
+   "method": "nirs",
+   "kind": "measured",
+   "value": "242",
+   "unit": "mmol(+)/kg",
+   "expressed_as": null,
+   "optional": false
+  },
+  {
+   "page": 7,
+   "label": "Mg-plant available",
+   "analyte": "Mg",
+   "pool": "plant_available",
+   "method": "cacl2",
+   "kind": "measured",
+   "value": "427",
+   "unit": "mg/kg",
+   "expressed_as": null,
+   "optional": false
+  },
+  {
+   "page": 7,
+   "label": "Mg-soil stock",
+   "analyte": "Mg",
+   "pool": "soil_stock",
+   "method": "nirs",
+   "kind": "measured",
+   "value": "29,4",
+   "unit": "mmol(+)/kg",
+   "expressed_as": null,
+   "optional": false
+  },
+  {
+   "page": 7,
+   "label": "Na-plant available",
+   "analyte": "Na",
+   "pool": "plant_available",
+   "method": "cacl2",
+   "kind": "measured",
+   "value": "184",
+   "unit": "mg/kg",
+   "expressed_as": null,
+   "optional": false
+  },
+  {
+   "page": 7,
+   "label": "Na-soil stock",
+   "analyte": "Na",
+   "pool": "soil_stock",
+   "method": "nirs",
+   "kind": "measured",
+   "value": "6,6",
+   "unit": "mmol(+)/kg",
+   "expressed_as": null,
+   "optional": false
+  },
+  {
+   "page": 7,
+   "label": "Si-plant available",
+   "analyte": "Si",
+   "pool": "plant_available",
+   "method": "cacl2",
+   "kind": "measured",
+   "value": "131210 ind)",
+   "unit": "µg/kg",
+   "expressed_as": null,
+   "optional": false
+  },
+  {
+   "page": 7,
+   "label": "Fe-plant available",
+   "analyte": "Fe",
+   "pool": "plant_available",
+   "method": "cacl2",
+   "kind": "measured",
+   "value": "4570",
+   "unit": "µg/kg",
+   "expressed_as": null,
+   "optional": false
+  },
+  {
+   "page": 7,
+   "label": "Zn-plant available",
+   "analyte": "Zn",
+   "pool": "plant_available",
+   "method": "cacl2",
+   "kind": "measured",
+   "value": "< 100",
+   "unit": "µg/kg",
+   "expressed_as": null,
+   "optional": false
+  },
+  {
+   "page": 7,
+   "label": "Mn-plant available",
+   "analyte": "Mn",
+   "pool": "plant_available",
+   "method": "cacl2",
+   "kind": "measured",
+   "value": "< 260",
+   "unit": "µg/kg",
+   "expressed_as": null,
+   "optional": false
+  },
+  {
+   "page": 7,
+   "label": "Cu-plant available",
+   "analyte": "Cu",
+   "pool": "plant_available",
+   "method": "cacl2",
+   "kind": "measured",
+   "value": "45",
+   "unit": "µg/kg",
+   "expressed_as": null,
+   "optional": false
+  },
+  {
+   "page": 7,
+   "label": "Co-plant available",
+   "analyte": "Co",
+   "pool": "plant_available",
+   "method": "cacl2",
+   "kind": "measured",
+   "value": "5,5",
+   "unit": "µg/kg",
+   "expressed_as": null,
+   "optional": false
+  },
+  {
+   "page": 7,
+   "label": "B-plant available",
+   "analyte": "B",
+   "pool": "plant_available",
+   "method": "cacl2",
+   "kind": "measured",
+   "value": "1033",
+   "unit": "µg/kg",
+   "expressed_as": null,
+   "optional": false
+  },
+  {
+   "page": 7,
+   "label": "Mo-plant available",
+   "analyte": "Mo",
+   "pool": "plant_available",
+   "method": "cacl2",
+   "kind": "measured",
+   "value": "12",
+   "unit": "µg/kg",
+   "expressed_as": null,
+   "optional": false
+  },
+  {
+   "page": 7,
+   "label": "Se-plant available",
+   "analyte": "Se",
+   "pool": "plant_available",
+   "method": "cacl2",
+   "kind": "measured",
+   "value": "4,9",
+   "unit": "µg/kg",
+   "expressed_as": null,
+   "optional": false
+  },
+  {
+   "page": 7,
+   "label": "Acidity (pH)",
+   "analyte": "pH",
+   "pool": "other",
+   "method": "nirs",
+   "kind": "measured",
+   "value": "6,8",
+   "unit": "1",
+   "expressed_as": null,
+   "optional": false
+  },
+  {
+   "page": 7,
+   "label": "C-organic",
+   "analyte": "OC",
+   "pool": "total",
+   "method": "nirs",
+   "kind": "measured",
+   "value": "1,03",
+   "unit": "%",
+   "expressed_as": null,
+   "optional": false
+  },
+  {
+   "page": 7,
+   "label": "Organic matter",
+   "analyte": "OM",
+   "pool": "total",
+   "method": "nirs",
+   "kind": "measured",
+   "value": "2,6",
+   "unit": "%",
+   "expressed_as": null,
+   "optional": false
+  },
+  {
+   "page": 7,
+   "label": "C-inorganic",
+   "analyte": "C_inorganic",
+   "pool": "total",
+   "method": "nirs",
+   "kind": "measured",
+   "value": "0,45",
+   "unit": "%",
+   "expressed_as": null,
+   "optional": false
+  },
+  {
+   "page": 7,
+   "label": "Carbonate lime",
+   "analyte": "CaCO3_total",
+   "pool": "total",
+   "method": "nirs",
+   "kind": "measured",
+   "value": "3,7",
+   "unit": "%",
+   "expressed_as": null,
+   "optional": false
+  },
+  {
+   "page": 7,
+   "label": "Clay (<2 µm)",
+   "analyte": "clay",
+   "pool": "physical",
+   "method": "nirs",
+   "kind": "measured",
+   "value": "30",
+   "unit": "%",
+   "expressed_as": null,
+   "optional": false
+  },
+  {
+   "page": 7,
+   "label": "Silt (2-50 µm)",
+   "analyte": "silt",
+   "pool": "physical",
+   "method": "nirs",
+   "kind": "measured",
+   "value": "53",
+   "unit": "%",
+   "expressed_as": null,
+   "optional": false
+  },
+  {
+   "page": 7,
+   "label": "Sand (>50 µm)",
+   "analyte": "sand",
+   "pool": "physical",
+   "method": "nirs",
+   "kind": "measured",
+   "value": "11",
+   "unit": "%",
+   "expressed_as": null,
+   "optional": false
+  },
+  {
+   "page": 7,
+   "label": "Cation Exchange Cap.(CEC)",
+   "analyte": "CEC",
+   "pool": "other",
+   "method": "nirs",
+   "kind": "measured",
+   "value": "263",
+   "unit": "mmol(+)/kg",
+   "expressed_as": null,
+   "optional": false
+  },
+  {
+   "page": 7,
+   "label": "Microbial biomass",
+   "analyte": "microbial_biomass",
+   "pool": "biological",
+   "method": "nirs",
+   "kind": "measured",
+   "value": "586",
+   "unit": "mg/kg",
+   "expressed_as": null,
+   "optional": false
+  },
+  {
+   "page": 7,
+   "label": "Microbial activity",
+   "analyte": "microbial_activity",
+   "pool": "biological",
+   "method": "nirs",
+   "kind": "measured",
+   "value": "< 1",
+   "unit": "mg/kg",
+   "expressed_as": null,
+   "optional": false
+  },
+  {
+   "page": 7,
+   "label": "Fungal biomass",
+   "analyte": "fungal_biomass",
+   "pool": "biological",
+   "method": "nirs",
+   "kind": "measured",
+   "value": "165",
+   "unit": "mg/kg",
+   "expressed_as": null,
+   "optional": false
+  },
+  {
+   "page": 7,
+   "label": "Bacterial biomass",
+   "analyte": "bacterial_biomass",
+   "pool": "biological",
+   "method": "nirs",
+   "kind": "measured",
+   "value": "213",
+   "unit": "mg/kg",
+   "expressed_as": null,
+   "optional": false
+  },
+  {
+   "page": 7,
+   "label": "Bulk density",
+   "analyte": "bulk_density",
+   "pool": "physical",
+   "method": "nirs",
+   "kind": "measured",
+   "value": "1439",
+   "unit": "kg/m3",
+   "expressed_as": null,
+   "optional": false
+  }
+ ],
+ "advice": [
+  {
+   "page": 2,
+   "category": "fertilizer_rate",
+   "nutrient": "P2O5",
+   "amount": "0",
+   "unit": "kg/ha"
+  },
+  {
+   "page": 2,
+   "category": "fertilizer_rate",
+   "nutrient": "K2O",
+   "amount": "230",
+   "unit": "kg/ha"
+  },
+  {
+   "page": 2,
+   "category": "fertilizer_rate",
+   "nutrient": "CaO",
+   "amount": "0",
+   "unit": "kg/ha"
+  },
+  {
+   "page": 2,
+   "category": "fertilizer_rate",
+   "nutrient": "MgO",
+   "amount": "0",
+   "unit": "kg/ha"
+  },
+  {
+   "page": 2,
+   "category": "lime",
+   "nutrient": "lime",
+   "amount": "0",
+   "unit": "kg/ha"
+  },
+  {
+   "page": 2,
+   "category": "organic_matter",
+   "nutrient": "effective OM",
+   "amount": "0",
+   "unit": "kg/ha"
+  },
+  {
+   "page": 2,
+   "category": "general",
+   "nutrient": null,
+   "amount": null,
+   "unit": null
+  },
+  {
+   "page": 3,
+   "category": "fertilizer_rate",
+   "nutrient": "N",
+   "amount": "72",
+   "unit": "kg/ha"
+  },
+  {
+   "page": 3,
+   "category": "fertilizer_rate",
+   "nutrient": "N",
+   "amount": "72",
+   "unit": "kg/ha"
+  },
+  {
+   "page": 3,
+   "category": "fertilizer_rate",
+   "nutrient": "N",
+   "amount": "176",
+   "unit": "kg/ha"
+  },
+  {
+   "page": 3,
+   "category": "fertilizer_rate",
+   "nutrient": "SO3",
+   "amount": "5",
+   "unit": "kg/ha"
+  },
+  {
+   "page": 3,
+   "category": "fertilizer_rate",
+   "nutrient": "SO3",
+   "amount": "0",
+   "unit": "kg/ha"
+  },
+  {
+   "page": 3,
+   "category": "fertilizer_rate",
+   "nutrient": "SO3",
+   "amount": "0",
+   "unit": "kg/ha"
+  },
+  {
+   "page": 3,
+   "category": "fertilizer_rate",
+   "nutrient": "P2O5",
+   "amount": "10",
+   "unit": "kg/ha"
+  },
+  {
+   "page": 3,
+   "category": "fertilizer_rate",
+   "nutrient": "P2O5",
+   "amount": "15",
+   "unit": "kg/ha"
+  },
+  {
+   "page": 3,
+   "category": "fertilizer_rate",
+   "nutrient": "P2O5",
+   "amount": "15",
+   "unit": "kg/ha"
+  },
+  {
+   "page": 3,
+   "category": "fertilizer_rate",
+   "nutrient": "K2O",
+   "amount": "35",
+   "unit": "kg/ha"
+  },
+  {
+   "page": 3,
+   "category": "fertilizer_rate",
+   "nutrient": "K2O",
+   "amount": "35",
+   "unit": "kg/ha"
+  },
+  {
+   "page": 3,
+   "category": "fertilizer_rate",
+   "nutrient": "K2O",
+   "amount": "30",
+   "unit": "kg/ha"
+  },
+  {
+   "page": 3,
+   "category": "fertilizer_rate",
+   "nutrient": "CaO",
+   "amount": "75",
+   "unit": "kg/ha"
+  },
+  {
+   "page": 3,
+   "category": "fertilizer_rate",
+   "nutrient": "CaO",
+   "amount": "40",
+   "unit": "kg/ha"
+  },
+  {
+   "page": 3,
+   "category": "fertilizer_rate",
+   "nutrient": "CaO",
+   "amount": "5",
+   "unit": "kg/ha"
+  },
+  {
+   "page": 3,
+   "category": "fertilizer_rate",
+   "nutrient": "MgO",
+   "amount": "0",
+   "unit": "kg/ha"
+  },
+  {
+   "page": 3,
+   "category": "fertilizer_rate",
+   "nutrient": "MgO",
+   "amount": "0",
+   "unit": "kg/ha"
+  },
+  {
+   "page": 3,
+   "category": "fertilizer_rate",
+   "nutrient": "MgO",
+   "amount": "0",
+   "unit": "kg/ha"
+  },
+  {
+   "page": 3,
+   "category": "fertilizer_rate",
+   "nutrient": "Zn",
+   "amount": "0,5",
+   "unit": "kg/ha"
+  },
+  {
+   "page": 3,
+   "category": "fertilizer_rate",
+   "nutrient": "Zn",
+   "amount": "0,5",
+   "unit": "kg/ha"
+  },
+  {
+   "page": 3,
+   "category": "fertilizer_rate",
+   "nutrient": "Zn",
+   "amount": "0,5",
+   "unit": "kg/ha"
+  },
+  {
+   "page": 3,
+   "category": "fertilizer_rate",
+   "nutrient": "Cu",
+   "amount": "0",
+   "unit": "kg/ha"
+  },
+  {
+   "page": 3,
+   "category": "fertilizer_rate",
+   "nutrient": "Cu",
+   "amount": "0",
+   "unit": "kg/ha"
+  },
+  {
+   "page": 3,
+   "category": "fertilizer_rate",
+   "nutrient": "Cu",
+   "amount": "0",
+   "unit": "kg/ha"
+  },
+  {
+   "page": 3,
+   "category": "fertilizer_rate",
+   "nutrient": "B",
+   "amount": "0",
+   "unit": "kg/ha"
+  },
+  {
+   "page": 3,
+   "category": "fertilizer_rate",
+   "nutrient": "B",
+   "amount": "0",
+   "unit": "kg/ha"
+  },
+  {
+   "page": 3,
+   "category": "fertilizer_rate",
+   "nutrient": "B",
+   "amount": "0",
+   "unit": "kg/ha"
+  },
+  {
+   "page": 3,
+   "category": "general",
+   "nutrient": null,
+   "amount": null,
+   "unit": null
+  },
+  {
+   "page": 4,
+   "category": "general",
+   "nutrient": null,
+   "amount": null,
+   "unit": null
+  },
+  {
+   "page": 5,
+   "category": "organic_matter",
+   "nutrient": "effective OM",
+   "amount": "1440",
+   "unit": "kg/ha"
+  },
+  {
+   "page": 5,
+   "category": "organic_matter",
+   "nutrient": "effective OM",
+   "amount": "1250",
+   "unit": null
+  },
+  {
+   "page": 6,
+   "category": "general",
+   "nutrient": null,
+   "amount": "11",
+   "unit": "mm"
+  }
+ ],
+ "blanks": [],
+ "scales": [
+  {
+   "page": 1,
+   "labels": [
+    "low",
+    "rath.low",
+    "good",
+    "rath.high",
+    "high"
+   ]
+  },
+  {
+   "page": 2,
+   "labels": [
+    "low",
+    "rath.low",
+    "good",
+    "very good"
+   ]
+  },
+  {
+   "page": 2,
+   "labels": [
+    "low",
+    "rath.low",
+    "good",
+    "rath.high",
+    "high"
+   ]
+  }
+ ]
+}

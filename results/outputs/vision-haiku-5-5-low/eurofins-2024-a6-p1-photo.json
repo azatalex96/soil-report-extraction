@@ -1,0 +1,2150 @@
+{
+  "schema_version": "1.0",
+  "report": {
+    "document_type": "soil_test",
+    "lab_name": "Eurofins Agro",
+    "lab_country": "Netherlands",
+    "language": "English",
+    "input_kind": "image",
+    "decimal_separator": ",",
+    "lab_sample_id": "501557/006515093",
+    "client_sample_name": "N4: A6",
+    "sampling_depth_cm": null,
+    "sampling_date": "07-11-2024",
+    "report_date": "13-11-2024"
+  },
+  "measurements": [
+    {
+      "id": "m1",
+      "analyte": "N",
+      "analyte_label": "Total N stock",
+      "pool": "soil_stock",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "1320",
+        "number": 1320.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "kg N/ha",
+        "normalized": "kg/ha"
+      },
+      "kind": "derived",
+      "lab_reference": {
+        "range_raw": "1200 - 1800",
+        "low": 1200.0,
+        "high": 1800.0,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.2,
+          0.345,
+          0.5,
+          0.37
+        ],
+        "quote": "Total N stock kg N/ha 1320 1200 - 1800",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m2",
+      "analyte": "CN_ratio",
+      "analyte_label": "C/N ratio",
+      "pool": "ratio",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "11",
+        "number": 11.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": null,
+        "normalized": "1"
+      },
+      "kind": "derived",
+      "lab_reference": {
+        "range_raw": "13 - 17",
+        "low": 13.0,
+        "high": 17.0,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.2,
+          0.355,
+          0.5,
+          0.38
+        ],
+        "quote": "C/N ratio 11 13 - 17",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m3",
+      "analyte": "N",
+      "analyte_label": "N-supplying capacity",
+      "pool": "supplying_capacity",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "25",
+        "number": 25.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "kg N/ha",
+        "normalized": "kg/ha"
+      },
+      "kind": "derived",
+      "lab_reference": {
+        "range_raw": "95 - 145",
+        "low": 95.0,
+        "high": 145.0,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.2,
+          0.365,
+          0.5,
+          0.39
+        ],
+        "quote": "N-supplying capacity kg N/ha 25 95 - 145",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m4",
+      "analyte": "S",
+      "analyte_label": "S-plant available",
+      "pool": "extractable",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "50",
+        "number": 50.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "kg S/ha",
+        "normalized": "kg/ha"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": "20 - 30",
+        "low": 20.0,
+        "high": 30.0,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.32,
+          0.39,
+          0.55,
+          0.41
+        ],
+        "quote": "S-plant available kg S/ha 50 20 - 30",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m5",
+      "analyte": "S",
+      "analyte_label": "Total S stock",
+      "pool": "soil_stock",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "1020",
+        "number": 1020.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "kg S/ha",
+        "normalized": "kg/ha"
+      },
+      "kind": "derived",
+      "lab_reference": {
+        "range_raw": "260 - 485",
+        "low": 260.0,
+        "high": 485.0,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.32,
+          0.4,
+          0.55,
+          0.42
+        ],
+        "quote": "Total S stock kg S/ha 1020 260 - 485",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m6",
+      "analyte": "CS_ratio",
+      "analyte_label": "C/S ratio",
+      "pool": "ratio",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "15",
+        "number": 15.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": null,
+        "normalized": "1"
+      },
+      "kind": "derived",
+      "lab_reference": {
+        "range_raw": "50 - 75",
+        "low": 50.0,
+        "high": 75.0,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.32,
+          0.415,
+          0.55,
+          0.435
+        ],
+        "quote": "C/S ratio 15 50 - 75",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m7",
+      "analyte": "S",
+      "analyte_label": "S-supplying capacity",
+      "pool": "supplying_capacity",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "24",
+        "number": 24.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "kg S/ha",
+        "normalized": "kg/ha"
+      },
+      "kind": "derived",
+      "lab_reference": {
+        "range_raw": "20 - 30",
+        "low": 20.0,
+        "high": 30.0,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.32,
+          0.43,
+          0.55,
+          0.45
+        ],
+        "quote": "S-supplying capacity kg S/ha 24 20 - 30",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m8",
+      "analyte": "P",
+      "analyte_label": "P-plant available",
+      "pool": "extractable",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "3,9",
+        "number": 3.9,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "kg P/ha",
+        "normalized": "kg/ha"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": "2,6 - 4,3",
+        "low": 2.6,
+        "high": 4.3,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.33,
+          0.44,
+          0.55,
+          0.46
+        ],
+        "quote": "P-plant available kg P/ha 3,9 2,6 - 4,3",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m9",
+      "analyte": "P",
+      "analyte_label": "P-soil stock",
+      "pool": "soil_stock",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "250",
+        "number": 250.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "kg P/ha",
+        "normalized": "kg/ha"
+      },
+      "kind": "derived",
+      "lab_reference": {
+        "range_raw": "220 - 285",
+        "low": 220.0,
+        "high": 285.0,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.33,
+          0.45,
+          0.55,
+          0.47
+        ],
+        "quote": "P-soil stock kg P/ha 250 220 - 285",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m10",
+      "analyte": "K",
+      "analyte_label": "K-plant available",
+      "pool": "extractable",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "225",
+        "number": 225.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "kg K/ha",
+        "normalized": "kg/ha"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": "100 - 160",
+        "low": 100.0,
+        "high": 160.0,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.33,
+          0.465,
+          0.55,
+          0.485
+        ],
+        "quote": "K-plant available kg K/ha 225 100 - 160",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m11",
+      "analyte": "K",
+      "analyte_label": "K-soil stock",
+      "pool": "soil_stock",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "225",
+        "number": 225.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "kg K/ha",
+        "normalized": "kg/ha"
+      },
+      "kind": "derived",
+      "lab_reference": {
+        "range_raw": "565 - 940",
+        "low": 565.0,
+        "high": 940.0,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.33,
+          0.48,
+          0.55,
+          0.5
+        ],
+        "quote": "K-soil stock kg K/ha 225 565 - 940",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m12",
+      "analyte": "Ca",
+      "analyte_label": "Ca-plant available",
+      "pool": "extractable",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "220",
+        "number": 220.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "kg Ca/ha",
+        "normalized": "kg/ha"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": "105 - 240",
+        "low": 105.0,
+        "high": 240.0,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.33,
+          0.495,
+          0.55,
+          0.515
+        ],
+        "quote": "Ca-plant available kg Ca/ha 220 105 - 240",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m13",
+      "analyte": "Ca",
+      "analyte_label": "Ca-soil stock",
+      "pool": "soil_stock",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "6430",
+        "number": 6430.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "kg Ca/ha",
+        "normalized": "kg/ha"
+      },
+      "kind": "derived",
+      "lab_reference": {
+        "range_raw": "5740 - 7305",
+        "low": 5740.0,
+        "high": 7305.0,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.33,
+          0.505,
+          0.55,
+          0.525
+        ],
+        "quote": "Ca-soil stock kg Ca/ha 6430 5740 - 7305",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m14",
+      "analyte": "Mg",
+      "analyte_label": "Mg-plant available",
+      "pool": "extractable",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "615",
+        "number": 615.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "kg Mg/ha",
+        "normalized": "kg/ha"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": "100 - 160",
+        "low": 100.0,
+        "high": 160.0,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.33,
+          0.52,
+          0.55,
+          0.54
+        ],
+        "quote": "Mg-plant available kg Mg/ha 615 100 - 160",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m15",
+      "analyte": "Mg",
+      "analyte_label": "Mg-soil stock",
+      "pool": "soil_stock",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "515",
+        "number": 515.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "kg Mg/ha",
+        "normalized": "kg/ha"
+      },
+      "kind": "derived",
+      "lab_reference": {
+        "range_raw": "260 - 435",
+        "low": 260.0,
+        "high": 435.0,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.33,
+          0.53,
+          0.55,
+          0.55
+        ],
+        "quote": "Mg-soil stock kg Mg/ha 515 260 - 435",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m16",
+      "analyte": "Na",
+      "analyte_label": "Na-plant available",
+      "pool": "extractable",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "265",
+        "number": 265.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "kg Na/ha",
+        "normalized": "kg/ha"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": "22 - 43",
+        "low": 22.0,
+        "high": 43.0,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.33,
+          0.55,
+          0.55,
+          0.57
+        ],
+        "quote": "Na-plant available kg Na/ha 265 22 - 43",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m17",
+      "analyte": "Na",
+      "analyte_label": "Na-soil stock",
+      "pool": "soil_stock",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "218",
+        "number": 218.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "kg Na/ha",
+        "normalized": "kg/ha"
+      },
+      "kind": "derived",
+      "lab_reference": {
+        "range_raw": "24 - 43",
+        "low": 24.0,
+        "high": 43.0,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.33,
+          0.56,
+          0.55,
+          0.58
+        ],
+        "quote": "Na-soil stock kg Na/ha 218 24 - 43",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m18",
+      "analyte": "Si",
+      "analyte_label": "Si-plant available",
+      "pool": "extractable",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "188810",
+        "number": 188810.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "g Si/ha",
+        "normalized": "g/ha"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": "8630 - 37410",
+        "low": 8630.0,
+        "high": 37410.0,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.42,
+          0.575,
+          0.56,
+          0.59
+        ],
+        "quote": "Si-plant available g Si/ha 188810 8630 - 37410",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m19",
+      "analyte": "Fe",
+      "analyte_label": "Fe-plant available",
+      "pool": "extractable",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "6580",
+        "number": 6580.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "g Fe/ha",
+        "normalized": "g/ha"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": "3600 - 6480",
+        "low": 3600.0,
+        "high": 6480.0,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.42,
+          0.59,
+          0.56,
+          0.605
+        ],
+        "quote": "Fe-plant available g Fe/ha 6580 3600 - 6480",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m20",
+      "analyte": "Zn",
+      "analyte_label": "Zn-plant available",
+      "pool": "extractable",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "< 140",
+        "number": 140.0,
+        "qualifier": "<",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "g Zn/ha",
+        "normalized": "g/ha"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": "720 - 1080",
+        "low": 720.0,
+        "high": 1080.0,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.42,
+          0.605,
+          0.56,
+          0.62
+        ],
+        "quote": "Zn-plant available g Zn/ha < 140 720 - 1080",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m21",
+      "analyte": "Mn",
+      "analyte_label": "Mn-plant available",
+      "pool": "extractable",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "< 370",
+        "number": 370.0,
+        "qualifier": "<",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "g Mn/ha",
+        "normalized": "g/ha"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": "1440 - 1870",
+        "low": 1440.0,
+        "high": 1870.0,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.42,
+          0.62,
+          0.56,
+          0.635
+        ],
+        "quote": "Mn-plant available g Mn/ha < 370 1440 - 1870",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m22",
+      "analyte": "Cu",
+      "analyte_label": "Cu-plant available",
+      "pool": "extractable",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "65",
+        "number": 65.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "g Cu/ha",
+        "normalized": "g/ha"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": "60 - 95",
+        "low": 60.0,
+        "high": 95.0,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.42,
+          0.635,
+          0.56,
+          0.65
+        ],
+        "quote": "Cu-plant available g Cu/ha 65 60 - 95",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m23",
+      "analyte": "Co",
+      "analyte_label": "Co-plant available",
+      "pool": "extractable",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "10",
+        "number": 10.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "g Co/ha",
+        "normalized": "g/ha"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": "5 - 10",
+        "low": 5.0,
+        "high": 10.0,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.42,
+          0.65,
+          0.56,
+          0.665
+        ],
+        "quote": "Co-plant available g Co/ha 10 5 - 10",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m24",
+      "analyte": "B",
+      "analyte_label": "B-plant available",
+      "pool": "extractable",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "1485",
+        "number": 1485.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "g B/ha",
+        "normalized": "g/ha"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": "230 - 315",
+        "low": 230.0,
+        "high": 315.0,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.42,
+          0.665,
+          0.56,
+          0.68
+        ],
+        "quote": "B-plant available g B/ha 1485 230 - 315",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m25",
+      "analyte": "Mo",
+      "analyte_label": "Mo-plant available",
+      "pool": "extractable",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "20",
+        "number": 20.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "g Mo/ha",
+        "normalized": "g/ha"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": "140 - 7200",
+        "low": 140.0,
+        "high": 7200.0,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.42,
+          0.68,
+          0.56,
+          0.695
+        ],
+        "quote": "Mo-plant available g Mo/ha 20 140 - 7200",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m26",
+      "analyte": "Se",
+      "analyte_label": "Se-plant available",
+      "pool": "extractable",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "7,1",
+        "number": 7.1,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "g Se/ha",
+        "normalized": "g/ha"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": "5,0 - 6,5",
+        "low": 5.0,
+        "high": 6.5,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.42,
+          0.695,
+          0.56,
+          0.71
+        ],
+        "quote": "Se-plant available g Se/ha 7,1 5,0 - 6,5",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m27",
+      "analyte": "pH",
+      "analyte_label": "Acidity (pH)",
+      "pool": "other",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "6,8",
+        "number": 6.8,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": null,
+        "normalized": "1"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": "> 6,4",
+        "low": 6.4,
+        "high": null,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.42,
+          0.715,
+          0.6,
+          0.73
+        ],
+        "quote": "Acidity (pH) 6,8 > 6,4",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m28",
+      "analyte": "OC",
+      "analyte_label": "C-organic",
+      "pool": "total",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "1,03",
+        "number": 1.03,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "%",
+        "normalized": "%"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": null,
+        "low": null,
+        "high": null,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.22,
+          0.735,
+          0.5,
+          0.75
+        ],
+        "quote": "C-organic % 1,03",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m29",
+      "analyte": "OM",
+      "analyte_label": "Organic matter",
+      "pool": "total",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "2,6",
+        "number": 2.6,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "%",
+        "normalized": "%"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": null,
+        "low": null,
+        "high": null,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.22,
+          0.745,
+          0.5,
+          0.76
+        ],
+        "quote": "Organic matter % 2,6",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m30",
+      "analyte": "unmapped",
+      "analyte_label": "SOC/SOM ratio",
+      "pool": "ratio",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "0,40",
+        "number": 0.4,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": null,
+        "normalized": "1"
+      },
+      "kind": "derived",
+      "lab_reference": {
+        "range_raw": null,
+        "low": null,
+        "high": null,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.22,
+          0.755,
+          0.5,
+          0.77
+        ],
+        "quote": "SOC/SOM ratio 0,40",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only",
+          "unmapped_analyte",
+          "analyte_label_mismatch"
+        ]
+      }
+    },
+    {
+      "id": "m31",
+      "analyte": "CaCO3_total",
+      "analyte_label": "Carbonate lime",
+      "pool": "total",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "3,7",
+        "number": 3.7,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "%",
+        "normalized": "%"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": "2,0 - 3,0",
+        "low": 2.0,
+        "high": 3.0,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.22,
+          0.775,
+          0.6,
+          0.79
+        ],
+        "quote": "Carbonate lime % 3,7 2,0 - 3,0",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m32",
+      "analyte": "clay",
+      "analyte_label": "Clay (<2 µm)",
+      "pool": "physical",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "30",
+        "number": 30.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "%",
+        "normalized": "%"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": null,
+        "low": null,
+        "high": null,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.22,
+          0.8,
+          0.4,
+          0.815
+        ],
+        "quote": "Clay (<2 µm) % 30",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m33",
+      "analyte": "silt",
+      "analyte_label": "Silt (2-50 µm)",
+      "pool": "physical",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "53",
+        "number": 53.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "%",
+        "normalized": "%"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": null,
+        "low": null,
+        "high": null,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.22,
+          0.815,
+          0.4,
+          0.83
+        ],
+        "quote": "Silt (2-50 µm) % 53",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m34",
+      "analyte": "sand",
+      "analyte_label": "Sand (>50 µm)",
+      "pool": "physical",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "11",
+        "number": 11.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "%",
+        "normalized": "%"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": null,
+        "low": null,
+        "high": null,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.22,
+          0.83,
+          0.4,
+          0.845
+        ],
+        "quote": "Sand (>50 µm) % 11",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m35",
+      "analyte": "fraction_lt16um",
+      "analyte_label": "<16 µm",
+      "pool": "physical",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "46",
+        "number": 46.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "%",
+        "normalized": "%"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": null,
+        "low": null,
+        "high": null,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.22,
+          0.845,
+          0.4,
+          0.86
+        ],
+        "quote": "<16 µm % 46",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m36",
+      "analyte": "CEC",
+      "analyte_label": "Cation Exch. Cap.(CEC)",
+      "pool": "other",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "263",
+        "number": 263.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "mmol+/kg",
+        "normalized": "mmol(+)/kg"
+      },
+      "kind": "derived",
+      "lab_reference": {
+        "range_raw": "> 224",
+        "low": 224.0,
+        "high": null,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.22,
+          0.86,
+          0.6,
+          0.875
+        ],
+        "quote": "Cation Exch. Cap.(CEC) mmol+/kg 263 > 224",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m37",
+      "analyte": "base_saturation",
+      "analyte_label": "CEC-saturation",
+      "pool": "saturation",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "100",
+        "number": 100.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "%",
+        "normalized": "%"
+      },
+      "kind": "derived",
+      "lab_reference": {
+        "range_raw": "> 95",
+        "low": 95.0,
+        "high": null,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.22,
+          0.87,
+          0.6,
+          0.885
+        ],
+        "quote": "CEC-saturation % 100 > 95",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m38",
+      "analyte": "Ca",
+      "analyte_label": "Ca-saturation",
+      "pool": "saturation",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "85",
+        "number": 85.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "%",
+        "normalized": "%"
+      },
+      "kind": "derived",
+      "lab_reference": {
+        "range_raw": "80 - 90",
+        "low": 80.0,
+        "high": 90.0,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.22,
+          0.88,
+          0.6,
+          0.895
+        ],
+        "quote": "Ca-saturation % 85 80 - 90",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m39",
+      "analyte": "Mg",
+      "analyte_label": "Mg-saturation",
+      "pool": "saturation",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "11",
+        "number": 11.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "%",
+        "normalized": "%"
+      },
+      "kind": "derived",
+      "lab_reference": {
+        "range_raw": "6,0 - 10",
+        "low": 6.0,
+        "high": 10.0,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.22,
+          0.89,
+          0.6,
+          0.905
+        ],
+        "quote": "Mg-saturation % 11 6,0 - 10",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m40",
+      "analyte": "K",
+      "analyte_label": "K-saturation",
+      "pool": "saturation",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "1,5",
+        "number": 1.5,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "%",
+        "normalized": "%"
+      },
+      "kind": "derived",
+      "lab_reference": {
+        "range_raw": "2,0 - 4,0",
+        "low": 2.0,
+        "high": 4.0,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.22,
+          0.9,
+          0.6,
+          0.915
+        ],
+        "quote": "K-saturation % 1,5 2,0 - 4,0",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m41",
+      "analyte": "Na",
+      "analyte_label": "Na-saturation",
+      "pool": "saturation",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "2,5",
+        "number": 2.5,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "%",
+        "normalized": "%"
+      },
+      "kind": "derived",
+      "lab_reference": {
+        "range_raw": "1,0 - 1,5",
+        "low": 1.0,
+        "high": 1.5,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.22,
+          0.915,
+          0.6,
+          0.93
+        ],
+        "quote": "Na-saturation % 2,5 1,0 - 1,5",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m42",
+      "analyte": "H",
+      "analyte_label": "H-saturation",
+      "pool": "saturation",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "< 0,1",
+        "number": 0.1,
+        "qualifier": "<",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "%",
+        "normalized": "%"
+      },
+      "kind": "derived",
+      "lab_reference": {
+        "range_raw": "< 1,0",
+        "low": null,
+        "high": 1.0,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.22,
+          0.93,
+          0.6,
+          0.945
+        ],
+        "quote": "H-saturation % < 0,1 < 1,0",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m43",
+      "analyte": "Al",
+      "analyte_label": "Al-saturation",
+      "pool": "saturation",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "< 0,1",
+        "number": 0.1,
+        "qualifier": "<",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "%",
+        "normalized": "%"
+      },
+      "kind": "derived",
+      "lab_reference": {
+        "range_raw": "< 1,0",
+        "low": null,
+        "high": 1.0,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.22,
+          0.94,
+          0.6,
+          0.955
+        ],
+        "quote": "Al-saturation % < 0,1 < 1,0",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    }
+  ],
+  "advice": [],
+  "issues": [
+    {
+      "severity": "warning",
+      "code": "texture_sum",
+      "message": "sand+silt+clay = 94 % on page 1",
+      "refs": [
+        "m32",
+        "m33",
+        "m34"
+      ]
+    }
+  ],
+  "run": {
+    "model": "claude-haiku-5-5",
+    "effort": "low",
+    "method": "vision",
+    "input_tokens": 6903,
+    "output_tokens": 10977,
+    "cost_usd": 0.0061788,
+    "seconds": 34.92,
+    "fallback_used": false
+  }
+}

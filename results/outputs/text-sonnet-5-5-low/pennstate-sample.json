@@ -1,0 +1,258 @@
+{
+  "schema_version": "1.0",
+  "report": {
+    "document_type": "soil_test",
+    "lab_name": null,
+    "lab_country": "US",
+    "language": "en",
+    "input_kind": "pdf_text",
+    "decimal_separator": ".",
+    "lab_sample_id": "S01-19627",
+    "client_sample_name": "Back 40",
+    "sampling_depth_cm": null,
+    "sampling_date": null,
+    "report_date": "06/11/2014"
+  },
+  "measurements": [
+    {
+      "id": "m1",
+      "analyte": "pH",
+      "analyte_label": "Soil pH",
+      "pool": "other",
+      "expressed_as": null,
+      "method": {
+        "raw": "1:1 soil:water pH",
+        "code": "water_1_1"
+      },
+      "value": {
+        "raw": "7.0",
+        "number": 7.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": null,
+        "normalized": "1"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": null,
+        "low": null,
+        "high": null,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [
+          "p1:L26"
+        ],
+        "label_line_ids": [],
+        "bbox": [
+          0.018333333769654916,
+          0.881530453460385,
+          0.03877446230720071,
+          0.8955356328174321
+        ],
+        "quote": "7.0",
+        "grounding": "verified"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "label_misaligned"
+        ]
+      }
+    },
+    {
+      "id": "m2",
+      "analyte": "OM",
+      "analyte_label": "Organic Matter %",
+      "pool": "total",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "3.0",
+        "number": 3.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "%",
+        "normalized": "%"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": null,
+        "low": null,
+        "high": null,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": null,
+        "quote": "",
+        "grounding": "failed"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "citation_failed"
+        ]
+      }
+    }
+  ],
+  "advice": [
+    {
+      "id": "a1",
+      "category": "fertilizer_rate",
+      "nutrient": "P2O5",
+      "amount": {
+        "raw": "100",
+        "number": 100.0,
+        "unit": "lb/A"
+      },
+      "crop": "Apples-Maintain",
+      "period": null,
+      "text": "Phosphate (P2O5): 100 lb/A",
+      "source": {
+        "page": 1,
+        "line_ids": [
+          "p1:L19",
+          "p1:L20"
+        ],
+        "bbox": [
+          0.0032352996028326697,
+          0.48309091124871767,
+          0.2685843075022978,
+          0.5021418176516138
+        ],
+        "grounding": "verified"
+      }
+    },
+    {
+      "id": "a2",
+      "category": "fertilizer_rate",
+      "nutrient": "K2O",
+      "amount": {
+        "raw": "80",
+        "number": 80.0,
+        "unit": "lb/A"
+      },
+      "crop": "Apples-Maintain",
+      "period": null,
+      "text": "Potash (K2O): 80 lb/A",
+      "source": {
+        "page": 1,
+        "line_ids": [
+          "p1:L21",
+          "p1:L22"
+        ],
+        "bbox": [
+          0.0032352996028326697,
+          0.5234697129991319,
+          0.2587745267581316,
+          0.5425206194020281
+        ],
+        "grounding": "verified"
+      }
+    },
+    {
+      "id": "a3",
+      "category": "lime",
+      "nutrient": null,
+      "amount": {
+        "raw": "NONE",
+        "number": null,
+        "unit": null
+      },
+      "crop": "Apples-Maintain",
+      "period": null,
+      "text": "Limestone: NONE",
+      "source": {
+        "page": 1,
+        "line_ids": [
+          "p1:L23",
+          "p1:L24"
+        ],
+        "bbox": null,
+        "grounding": "failed"
+      }
+    },
+    {
+      "id": "a4",
+      "category": "general",
+      "nutrient": "N",
+      "amount": null,
+      "crop": "Apples-Maintain",
+      "period": null,
+      "text": "Nitrogen should be applied based on leaf analysis and shoot growth.",
+      "source": {
+        "page": 1,
+        "line_ids": [
+          "p1:L12",
+          "p1:L13",
+          "p1:L14",
+          "p1:L15",
+          "p1:L16"
+        ],
+        "bbox": [
+          0.0016666666355008393,
+          0.6075155855429293,
+          0.8696663052428002,
+          0.6972780323991872
+        ],
+        "grounding": "verified"
+      }
+    },
+    {
+      "id": "a5",
+      "category": "timing",
+      "nutrient": null,
+      "amount": null,
+      "crop": null,
+      "period": "N four to six weeks before bloom",
+      "text": "Lime and fertilizer except N may be applied anytime; apply N four to six weeks before bloom.",
+      "source": {
+        "page": 2,
+        "line_ids": [
+          "p2:L1",
+          "p2:L2"
+        ],
+        "bbox": [
+          0.08009803996366613,
+          0.02541940380828549,
+          0.8114878336588541,
+          0.05964131307120275
+        ],
+        "grounding": "verified"
+      }
+    }
+  ],
+  "issues": [
+    {
+      "severity": "warning",
+      "code": "uncited_values",
+      "message": "17 of 18 bare numbers on page 1 are not cited by any value or advice; the extraction may be incomplete",
+      "refs": []
+    }
+  ],
+  "run": {
+    "model": "claude-sonnet-5-5",
+    "effort": "low",
+    "method": "text",
+    "input_tokens": 6676,
+    "output_tokens": 1101,
+    "cost_usd": 0.024362,
+    "seconds": 6.41,
+    "fallback_used": false
+  }
+}

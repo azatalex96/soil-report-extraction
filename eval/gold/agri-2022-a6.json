@@ -1,0 +1,329 @@
+{
+ "doc": "agri-2022-a6",
+ "decimal_separator": ",",
+ "report": {
+  "lab_name": "AGRI 2000 ITALIA srl",
+  "language": "it",
+  "lab_sample_id": "IT30415",
+  "sampling_date": "2022-02-10",
+  "depth_cm": null
+ },
+ "measurements": [
+  {
+   "page": 1,
+   "label": "Sabbia %",
+   "analyte": "sand",
+   "pool": "physical",
+   "method": "bouyoucos",
+   "kind": "measured",
+   "value": "51,0",
+   "unit": "%",
+   "expressed_as": null,
+   "optional": false
+  },
+  {
+   "page": 1,
+   "label": "Limo %",
+   "analyte": "silt",
+   "pool": "physical",
+   "method": "bouyoucos",
+   "kind": "measured",
+   "value": "34,0",
+   "unit": "%",
+   "expressed_as": null,
+   "optional": false
+  },
+  {
+   "page": 1,
+   "label": "Argilla %",
+   "analyte": "clay",
+   "pool": "physical",
+   "method": "bouyoucos",
+   "kind": "measured",
+   "value": "15,0",
+   "unit": "%",
+   "expressed_as": null,
+   "optional": false
+  },
+  {
+   "page": 1,
+   "label": "pH (Acqua)",
+   "analyte": "pH",
+   "pool": "other",
+   "method": "water_1_2",
+   "kind": "measured",
+   "value": "8,24",
+   "unit": "1",
+   "expressed_as": null,
+   "optional": false
+  },
+  {
+   "page": 1,
+   "label": "Salinità dS/m",
+   "analyte": "EC",
+   "pool": "other",
+   "method": "water_1_2",
+   "kind": "measured",
+   "value": "0,32",
+   "unit": "dS/m",
+   "expressed_as": null,
+   "optional": false
+  },
+  {
+   "page": 1,
+   "label": "Calcare Totale %",
+   "analyte": "CaCO3_total",
+   "pool": "total",
+   "method": "calcimeter",
+   "kind": "measured",
+   "value": "8,0",
+   "unit": "%",
+   "expressed_as": null,
+   "optional": false
+  },
+  {
+   "page": 1,
+   "label": "Calcare attivo %",
+   "analyte": "CaCO3_active",
+   "pool": "extractable",
+   "method": "druineau",
+   "kind": "measured",
+   "value": "4,0",
+   "unit": "%",
+   "expressed_as": null,
+   "optional": false
+  },
+  {
+   "page": 1,
+   "label": "C.S.C. (meq /100 g)",
+   "analyte": "CEC",
+   "pool": "other",
+   "method": null,
+   "kind": "measured",
+   "value": "11,00",
+   "unit": "cmol(+)/kg",
+   "expressed_as": null,
+   "optional": false
+  },
+  {
+   "page": 1,
+   "label": "C/N",
+   "analyte": "CN_ratio",
+   "pool": "ratio",
+   "method": null,
+   "kind": "derived",
+   "value": "5,4",
+   "unit": "1",
+   "expressed_as": null,
+   "optional": false
+  },
+  {
+   "page": 1,
+   "label": "Mg / K (meq/meq)",
+   "analyte": "Mg_K_ratio",
+   "pool": "ratio",
+   "method": null,
+   "kind": "derived",
+   "value": "5,4",
+   "unit": "1",
+   "expressed_as": null,
+   "optional": false
+  },
+  {
+   "page": 1,
+   "label": "Sostanza Organica %",
+   "analyte": "OM",
+   "pool": "total",
+   "method": "walkley_black",
+   "kind": "measured",
+   "value": "0,83",
+   "unit": "%",
+   "expressed_as": null,
+   "optional": false,
+   "bar": [
+    "M.BAS."
+   ]
+  },
+  {
+   "page": 1,
+   "label": "Azoto Totale ‰",
+   "analyte": "N",
+   "pool": "total",
+   "method": "kjeldahl",
+   "kind": "measured",
+   "value": "0,90",
+   "unit": "g/kg",
+   "expressed_as": null,
+   "optional": false,
+   "bar": [
+    "BASSO"
+   ]
+  },
+  {
+   "page": 1,
+   "label": "Fosforo assim. P ppm",
+   "analyte": "P",
+   "pool": "extractable",
+   "method": "olsen",
+   "kind": "measured",
+   "value": "12",
+   "unit": "mg/kg",
+   "expressed_as": null,
+   "optional": false,
+   "bar": [
+    "BASSO"
+   ]
+  },
+  {
+   "page": 1,
+   "label": "Potassio sc. K ppm",
+   "analyte": "K",
+   "pool": "exchangeable",
+   "method": "bacl2",
+   "kind": "measured",
+   "value": "440",
+   "unit": "mg/kg",
+   "expressed_as": null,
+   "optional": false,
+   "bar": [
+    "M.ALTO"
+   ]
+  },
+  {
+   "page": 1,
+   "label": "Calcio sc. Ca ppm",
+   "analyte": "Ca",
+   "pool": "exchangeable",
+   "method": "bacl2",
+   "kind": "measured",
+   "value": "4584",
+   "unit": "mg/kg",
+   "expressed_as": null,
+   "optional": false,
+   "bar": [
+    "M.ALTO"
+   ]
+  },
+  {
+   "page": 1,
+   "label": "Magnesio sc. Mg ppm",
+   "analyte": "Mg",
+   "pool": "exchangeable",
+   "method": "bacl2",
+   "kind": "measured",
+   "value": "729",
+   "unit": "mg/kg",
+   "expressed_as": null,
+   "optional": false,
+   "bar": [
+    "M.ALTO"
+   ]
+  },
+  {
+   "page": 1,
+   "label": "Sodio sc. Na ppm",
+   "analyte": "Na",
+   "pool": "exchangeable",
+   "method": "bacl2",
+   "kind": "measured",
+   "value": "105",
+   "unit": "mg/kg",
+   "expressed_as": null,
+   "optional": false,
+   "bar": [
+    "M.BAS."
+   ]
+  },
+  {
+   "page": 1,
+   "label": "Ferro ass. Fe ppm",
+   "analyte": "Fe",
+   "pool": "extractable",
+   "method": "dtpa_lindsay_norvell",
+   "kind": "measured",
+   "value": "3,8",
+   "unit": "mg/kg",
+   "expressed_as": null,
+   "optional": false,
+   "bar": [
+    "BASSO"
+   ]
+  },
+  {
+   "page": 1,
+   "label": "Manganese ass. Mn ppm",
+   "analyte": "Mn",
+   "pool": "extractable",
+   "method": "dtpa_lindsay_norvell",
+   "kind": "measured",
+   "value": "2,6",
+   "unit": "mg/kg",
+   "expressed_as": null,
+   "optional": false,
+   "bar": [
+    "BASSO",
+    "NORMALE"
+   ]
+  },
+  {
+   "page": 1,
+   "label": "Zinco ass. Zn ppm",
+   "analyte": "Zn",
+   "pool": "extractable",
+   "method": "dtpa_lindsay_norvell",
+   "kind": "measured",
+   "value": "4,0",
+   "unit": "mg/kg",
+   "expressed_as": null,
+   "optional": false,
+   "bar": [
+    "M.ALTO"
+   ]
+  },
+  {
+   "page": 1,
+   "label": "Rame ass. Cu ppm",
+   "analyte": "Cu",
+   "pool": "extractable",
+   "method": "dtpa_lindsay_norvell",
+   "kind": "measured",
+   "value": "1,1",
+   "unit": "mg/kg",
+   "expressed_as": null,
+   "optional": false,
+   "bar": [
+    "ALTO"
+   ]
+  },
+  {
+   "page": 1,
+   "label": "Boro ass. B ppm",
+   "analyte": "B",
+   "pool": "extractable",
+   "method": "azomethine_h",
+   "kind": "measured",
+   "value": "0,5",
+   "unit": "mg/kg",
+   "expressed_as": null,
+   "optional": false,
+   "bar": [
+    "BASSO",
+    "NORMALE"
+   ]
+  }
+ ],
+ "advice": [],
+ "blanks": [],
+ "scales": [
+  {
+   "page": 1,
+   "labels": [
+    "M.BAS.",
+    "BASSO",
+    "NORMALE",
+    "ALTO",
+    "M.ALTO"
+   ]
+  }
+ ]
+}

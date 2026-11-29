@@ -1,0 +1,11 @@
+.env
+__pycache__/
+.venv/
+.superpowers/
+/*.pdf
+/*.PDF
+results/cache/round0/
+results/cache/superseded-*/
+*.egg-info/
+scripts/redactions.local.json
+.vscode/

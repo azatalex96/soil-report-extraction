@@ -1,0 +1,283 @@
+{
+ "doc": "pennstate-sample",
+ "decimal_separator": ".",
+ "report": {
+  "lab_name": "Agricultural Analytical Services Laboratory, The Pennsylvania State University",
+  "language": "en",
+  "lab_sample_id": "S01-19627",
+  "sampling_date": null,
+  "depth_cm": null
+ },
+ "measurements": [
+  {
+   "page": 1,
+   "label": "Soil pH (nutrient levels summary)",
+   "analyte": "pH",
+   "pool": "other",
+   "method": "water_1_1",
+   "kind": "derived",
+   "value": "7.0",
+   "unit": "1",
+   "expressed_as": null,
+   "optional": true,
+   "bar": [
+    "Exceeds Crop Needs"
+   ]
+  },
+  {
+   "page": 1,
+   "label": "Phosphate (P2O5)",
+   "analyte": "P",
+   "pool": "extractable",
+   "method": "mehlich3",
+   "kind": "derived",
+   "value": "160",
+   "unit": "lb/acre",
+   "expressed_as": "P2O5",
+   "optional": false,
+   "bar": [
+    "Deficient"
+   ]
+  },
+  {
+   "page": 1,
+   "label": "Potash (K2O)",
+   "analyte": "K",
+   "pool": "exchangeable",
+   "method": "mehlich3",
+   "kind": "derived",
+   "value": "240",
+   "unit": "lb/acre",
+   "expressed_as": "K2O",
+   "optional": false,
+   "bar": [
+    "Deficient"
+   ]
+  },
+  {
+   "page": 1,
+   "label": "Magnesium (MgO)",
+   "analyte": "Mg",
+   "pool": "exchangeable",
+   "method": "mehlich3",
+   "kind": "derived",
+   "value": "332",
+   "unit": "lb/acre",
+   "expressed_as": "MgO",
+   "optional": false,
+   "bar": [
+    "Optimum"
+   ]
+  },
+  {
+   "page": 1,
+   "label": "Calcium (CaO)",
+   "analyte": "Ca",
+   "pool": "exchangeable",
+   "method": "mehlich3",
+   "kind": "derived",
+   "value": "4448",
+   "unit": "lb/acre",
+   "expressed_as": "CaO",
+   "optional": false,
+   "bar": [
+    "Exceeds Crop Needs"
+   ]
+  },
+  {
+   "page": 1,
+   "label": "pH (1:1 soil:water)",
+   "analyte": "pH",
+   "pool": "other",
+   "method": "water_1_1",
+   "kind": "measured",
+   "value": "7.0",
+   "unit": "1",
+   "expressed_as": null,
+   "optional": false
+  },
+  {
+   "page": 1,
+   "label": "P lb/A (Mehlich 3)",
+   "analyte": "P",
+   "pool": "extractable",
+   "method": "mehlich3",
+   "kind": "measured",
+   "value": "70",
+   "unit": "lb/acre",
+   "expressed_as": null,
+   "optional": false
+  },
+  {
+   "page": 1,
+   "label": "Acidity (Mehlich Buffer)",
+   "analyte": "acidity_exch",
+   "pool": "exchangeable",
+   "method": "mehlich_buffer",
+   "kind": "measured",
+   "value": "0.0",
+   "unit": "cmol(+)/kg",
+   "expressed_as": null,
+   "optional": false
+  },
+  {
+   "page": 1,
+   "label": "K (meq/100g)",
+   "analyte": "K",
+   "pool": "exchangeable",
+   "method": "mehlich3",
+   "kind": "measured",
+   "value": "0.3",
+   "unit": "cmol(+)/kg",
+   "expressed_as": null,
+   "optional": false
+  },
+  {
+   "page": 1,
+   "label": "Mg (meq/100g)",
+   "analyte": "Mg",
+   "pool": "exchangeable",
+   "method": "mehlich3",
+   "kind": "measured",
+   "value": "0.8",
+   "unit": "cmol(+)/kg",
+   "expressed_as": null,
+   "optional": false
+  },
+  {
+   "page": 1,
+   "label": "Ca (meq/100g)",
+   "analyte": "Ca",
+   "pool": "exchangeable",
+   "method": "mehlich3",
+   "kind": "measured",
+   "value": "8.0",
+   "unit": "cmol(+)/kg",
+   "expressed_as": null,
+   "optional": false
+  },
+  {
+   "page": 1,
+   "label": "CEC (summation of cations)",
+   "analyte": "CEC",
+   "pool": "other",
+   "method": "sum_of_cations",
+   "kind": "derived",
+   "value": "9.1",
+   "unit": "cmol(+)/kg",
+   "expressed_as": null,
+   "optional": false
+  },
+  {
+   "page": 1,
+   "label": "% Saturation of the CEC K",
+   "analyte": "K",
+   "pool": "saturation",
+   "method": null,
+   "kind": "derived",
+   "value": "2.8",
+   "unit": "%",
+   "expressed_as": null,
+   "optional": false
+  },
+  {
+   "page": 1,
+   "label": "% Saturation of the CEC Mg",
+   "analyte": "Mg",
+   "pool": "saturation",
+   "method": null,
+   "kind": "derived",
+   "value": "9.2",
+   "unit": "%",
+   "expressed_as": null,
+   "optional": false
+  },
+  {
+   "page": 1,
+   "label": "% Saturation of the CEC Ca",
+   "analyte": "Ca",
+   "pool": "saturation",
+   "method": null,
+   "kind": "derived",
+   "value": "88.0",
+   "unit": "%",
+   "expressed_as": null,
+   "optional": false
+  }
+ ],
+ "advice": [
+  {
+   "page": 1,
+   "category": "lime",
+   "nutrient": "limestone",
+   "amount": null,
+   "unit": null
+  },
+  {
+   "page": 1,
+   "category": "fertilizer_rate",
+   "nutrient": "Mg",
+   "amount": null,
+   "unit": null
+  },
+  {
+   "page": 1,
+   "category": "fertilizer_rate",
+   "nutrient": "P2O5",
+   "amount": "100",
+   "unit": "lb/acre"
+  },
+  {
+   "page": 1,
+   "category": "fertilizer_rate",
+   "nutrient": "K2O",
+   "amount": "80",
+   "unit": "lb/acre"
+  },
+  {
+   "page": 1,
+   "category": "general",
+   "nutrient": null,
+   "amount": null,
+   "unit": null
+  },
+  {
+   "page": 2,
+   "category": "timing",
+   "nutrient": null,
+   "amount": null,
+   "unit": null
+  },
+  {
+   "page": 2,
+   "category": "general",
+   "nutrient": null,
+   "amount": null,
+   "unit": null
+  }
+ ],
+ "blanks": [
+  {
+   "page": 1,
+   "analyte": "OM"
+  },
+  {
+   "page": 1,
+   "analyte": "NO3_N"
+  },
+  {
+   "page": 1,
+   "analyte": "EC"
+  }
+ ],
+ "scales": [
+  {
+   "page": 1,
+   "labels": [
+    "Deficient",
+    "Optimum",
+    "Exceeds Crop Needs"
+   ]
+  }
+ ]
+}

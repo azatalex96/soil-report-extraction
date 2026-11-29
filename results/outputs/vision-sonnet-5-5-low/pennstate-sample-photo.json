@@ -1,0 +1,917 @@
+{
+  "schema_version": "1.0",
+  "report": {
+    "document_type": "soil_test",
+    "lab_name": "Penn State Agricultural Analytical Services Laboratory",
+    "lab_country": "US",
+    "language": "en",
+    "input_kind": "image",
+    "decimal_separator": ".",
+    "lab_sample_id": "S01-19627",
+    "client_sample_name": "Back 40",
+    "sampling_depth_cm": null,
+    "sampling_date": null,
+    "report_date": "06/11/2014"
+  },
+  "measurements": [
+    {
+      "id": "m1",
+      "analyte": "pH",
+      "analyte_label": "Soil pH",
+      "pool": "other",
+      "expressed_as": null,
+      "method": {
+        "raw": "1:1 soil:water pH",
+        "code": "water_1_1"
+      },
+      "value": {
+        "raw": "7.0",
+        "number": 7.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": null,
+        "normalized": "1"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": null,
+        "low": null,
+        "high": null,
+        "rating_raw": null,
+        "rating": null,
+        "bar": {
+          "label": "Exceeds Crop Needs",
+          "level": "high",
+          "position": null,
+          "measured_label": null,
+          "neighbour_label": null,
+          "status": "image_only"
+        }
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.23,
+          0.31,
+          0.26,
+          0.33
+        ],
+        "quote": "7.0",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m2",
+      "analyte": "P",
+      "analyte_label": "Phosphate (P2O5)",
+      "pool": "extractable",
+      "expressed_as": "P2O5",
+      "method": {
+        "raw": "Mehlich 3 (ICP)",
+        "code": "mehlich3"
+      },
+      "value": {
+        "raw": "160",
+        "number": 160.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "lb/A",
+        "normalized": "lb/acre"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": null,
+        "low": null,
+        "high": null,
+        "rating_raw": null,
+        "rating": null,
+        "bar": {
+          "label": "Deficient",
+          "level": "low",
+          "position": null,
+          "measured_label": null,
+          "neighbour_label": null,
+          "status": "image_only"
+        }
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.23,
+          0.327,
+          0.27,
+          0.343
+        ],
+        "quote": "160",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m3",
+      "analyte": "K",
+      "analyte_label": "Potash (K2O)",
+      "pool": "extractable",
+      "expressed_as": "K2O",
+      "method": {
+        "raw": "Mehlich 3 (ICP)",
+        "code": "mehlich3"
+      },
+      "value": {
+        "raw": "240",
+        "number": 240.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "lb/A",
+        "normalized": "lb/acre"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": null,
+        "low": null,
+        "high": null,
+        "rating_raw": null,
+        "rating": null,
+        "bar": {
+          "label": "Deficient",
+          "level": "low",
+          "position": null,
+          "measured_label": null,
+          "neighbour_label": null,
+          "status": "image_only"
+        }
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.23,
+          0.343,
+          0.27,
+          0.359
+        ],
+        "quote": "240",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m4",
+      "analyte": "Mg",
+      "analyte_label": "Magnesium (MgO)",
+      "pool": "extractable",
+      "expressed_as": "MgO",
+      "method": {
+        "raw": "Mehlich 3 (ICP)",
+        "code": "mehlich3"
+      },
+      "value": {
+        "raw": "332",
+        "number": 332.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "lb/A",
+        "normalized": "lb/acre"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": null,
+        "low": null,
+        "high": null,
+        "rating_raw": null,
+        "rating": null,
+        "bar": {
+          "label": "Optimum",
+          "level": "optimum",
+          "position": null,
+          "measured_label": null,
+          "neighbour_label": null,
+          "status": "image_only"
+        }
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.23,
+          0.36,
+          0.27,
+          0.375
+        ],
+        "quote": "332",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m5",
+      "analyte": "Ca",
+      "analyte_label": "Calcium (CaO)",
+      "pool": "extractable",
+      "expressed_as": "CaO",
+      "method": {
+        "raw": "Mehlich 3 (ICP)",
+        "code": "mehlich3"
+      },
+      "value": {
+        "raw": "4448",
+        "number": 4448.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "lb/A",
+        "normalized": "lb/acre"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": null,
+        "low": null,
+        "high": null,
+        "rating_raw": null,
+        "rating": null,
+        "bar": {
+          "label": "Exceeds Crop Needs",
+          "level": "high",
+          "position": null,
+          "measured_label": null,
+          "neighbour_label": null,
+          "status": "image_only"
+        }
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.23,
+          0.375,
+          0.28,
+          0.392
+        ],
+        "quote": "4448",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m6",
+      "analyte": "pH",
+      "analyte_label": "1pH",
+      "pool": "other",
+      "expressed_as": null,
+      "method": {
+        "raw": "1:1 soil:water pH",
+        "code": "water_1_1"
+      },
+      "value": {
+        "raw": "7.0",
+        "number": 7.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": null,
+        "normalized": "1"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": null,
+        "low": null,
+        "high": null,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.1,
+          0.84,
+          0.13,
+          0.855
+        ],
+        "quote": "7.0",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m7",
+      "analyte": "P",
+      "analyte_label": "2P lb/A",
+      "pool": "extractable",
+      "expressed_as": null,
+      "method": {
+        "raw": "Mehlich 3 (ICP)",
+        "code": "mehlich3"
+      },
+      "value": {
+        "raw": "70",
+        "number": 70.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "lb/A",
+        "normalized": "lb/acre"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": null,
+        "low": null,
+        "high": null,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.15,
+          0.84,
+          0.18,
+          0.855
+        ],
+        "quote": "70",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m8",
+      "analyte": "acidity_exch",
+      "analyte_label": "3Acidity",
+      "pool": "exchangeable",
+      "expressed_as": null,
+      "method": {
+        "raw": "Mehlich Buffer pH",
+        "code": "mehlich_buffer"
+      },
+      "value": {
+        "raw": "0.0",
+        "number": 0.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "meq/100g",
+        "normalized": "cmol(+)/kg"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": null,
+        "low": null,
+        "high": null,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.21,
+          0.83,
+          0.24,
+          0.855
+        ],
+        "quote": "0.0",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m9",
+      "analyte": "K",
+      "analyte_label": "2K",
+      "pool": "exchangeable",
+      "expressed_as": null,
+      "method": {
+        "raw": "Mehlich 3 (ICP)",
+        "code": "mehlich3"
+      },
+      "value": {
+        "raw": "0.3",
+        "number": 0.3,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "meq/100g",
+        "normalized": "cmol(+)/kg"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": null,
+        "low": null,
+        "high": null,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.27,
+          0.83,
+          0.3,
+          0.855
+        ],
+        "quote": "0.3",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m10",
+      "analyte": "Mg",
+      "analyte_label": "2Mg",
+      "pool": "exchangeable",
+      "expressed_as": null,
+      "method": {
+        "raw": "Mehlich 3 (ICP)",
+        "code": "mehlich3"
+      },
+      "value": {
+        "raw": "0.8",
+        "number": 0.8,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "meq/100g",
+        "normalized": "cmol(+)/kg"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": null,
+        "low": null,
+        "high": null,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.33,
+          0.83,
+          0.36,
+          0.855
+        ],
+        "quote": "0.8",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m11",
+      "analyte": "Ca",
+      "analyte_label": "2Ca",
+      "pool": "exchangeable",
+      "expressed_as": null,
+      "method": {
+        "raw": "Mehlich 3 (ICP)",
+        "code": "mehlich3"
+      },
+      "value": {
+        "raw": "8.0",
+        "number": 8.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "meq/100g",
+        "normalized": "cmol(+)/kg"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": null,
+        "low": null,
+        "high": null,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.37,
+          0.83,
+          0.4,
+          0.855
+        ],
+        "quote": "8.0",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m12",
+      "analyte": "CEC",
+      "analyte_label": "4CEC",
+      "pool": "other",
+      "expressed_as": null,
+      "method": {
+        "raw": "Summation of Cations",
+        "code": "sum_of_cations"
+      },
+      "value": {
+        "raw": "9.1",
+        "number": 9.1,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "meq/100g",
+        "normalized": "cmol(+)/kg"
+      },
+      "kind": "derived",
+      "lab_reference": {
+        "range_raw": null,
+        "low": null,
+        "high": null,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.42,
+          0.83,
+          0.46,
+          0.855
+        ],
+        "quote": "9.1",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m13",
+      "analyte": "K",
+      "analyte_label": "% Saturation K",
+      "pool": "saturation",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "2.8",
+        "number": 2.8,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "%",
+        "normalized": "%"
+      },
+      "kind": "derived",
+      "lab_reference": {
+        "range_raw": null,
+        "low": null,
+        "high": null,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.48,
+          0.83,
+          0.51,
+          0.855
+        ],
+        "quote": "2.8",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m14",
+      "analyte": "Mg",
+      "analyte_label": "% Saturation Mg",
+      "pool": "saturation",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "9.2",
+        "number": 9.2,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "%",
+        "normalized": "%"
+      },
+      "kind": "derived",
+      "lab_reference": {
+        "range_raw": null,
+        "low": null,
+        "high": null,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.53,
+          0.83,
+          0.57,
+          0.855
+        ],
+        "quote": "9.2",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    },
+    {
+      "id": "m15",
+      "analyte": "Ca",
+      "analyte_label": "% Saturation Ca",
+      "pool": "saturation",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "88.0",
+        "number": 88.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "%",
+        "normalized": "%"
+      },
+      "kind": "derived",
+      "lab_reference": {
+        "range_raw": null,
+        "low": null,
+        "high": null,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [],
+        "label_line_ids": [],
+        "bbox": [
+          0.58,
+          0.83,
+          0.62,
+          0.855
+        ],
+        "quote": "88.0",
+        "grounding": "image_only"
+      },
+      "review": {
+        "status": "needs_review",
+        "reasons": [
+          "image_only"
+        ]
+      }
+    }
+  ],
+  "advice": [
+    {
+      "id": "a1",
+      "category": "lime",
+      "nutrient": null,
+      "amount": {
+        "raw": "NONE",
+        "number": null,
+        "unit": null
+      },
+      "crop": "Apples-Maintain",
+      "period": null,
+      "text": "Limestone: NONE",
+      "source": {
+        "page": 1,
+        "line_ids": [],
+        "bbox": [
+          0.08,
+          0.43,
+          0.28,
+          0.46
+        ],
+        "grounding": "image_only"
+      }
+    },
+    {
+      "id": "a2",
+      "category": "fertilizer_rate",
+      "nutrient": "Mg",
+      "amount": {
+        "raw": "NONE",
+        "number": null,
+        "unit": null
+      },
+      "crop": "Apples-Maintain",
+      "period": null,
+      "text": "Magnesium (Mg): NONE",
+      "source": {
+        "page": 1,
+        "line_ids": [],
+        "bbox": [
+          0.08,
+          0.46,
+          0.3,
+          0.485
+        ],
+        "grounding": "image_only"
+      }
+    },
+    {
+      "id": "a3",
+      "category": "fertilizer_rate",
+      "nutrient": "P2O5",
+      "amount": {
+        "raw": "100",
+        "number": 100.0,
+        "unit": "lb/A"
+      },
+      "crop": "Apples-Maintain",
+      "period": null,
+      "text": "Phosphate (P2O5): 100 lb/A",
+      "source": {
+        "page": 1,
+        "line_ids": [],
+        "bbox": [
+          0.08,
+          0.49,
+          0.32,
+          0.52
+        ],
+        "grounding": "image_only"
+      }
+    },
+    {
+      "id": "a4",
+      "category": "fertilizer_rate",
+      "nutrient": "K2O",
+      "amount": {
+        "raw": "80",
+        "number": 80.0,
+        "unit": "lb/A"
+      },
+      "crop": "Apples-Maintain",
+      "period": null,
+      "text": "Potash (K2O): 80 lb/A",
+      "source": {
+        "page": 1,
+        "line_ids": [],
+        "bbox": [
+          0.08,
+          0.52,
+          0.3,
+          0.555
+        ],
+        "grounding": "image_only"
+      }
+    },
+    {
+      "id": "a5",
+      "category": "general",
+      "nutrient": "N",
+      "amount": null,
+      "crop": null,
+      "period": null,
+      "text": "Nitrogen should be applied based on leaf analysis and shoot growth. Bearing trees shoot growth 12 to 18 inches; general guideline 0.02 lb actual N per tree per year of tree age, not exceeding 0.30 lb N per tree per year. Reduce N if terminal growth excessive, fruit color inadequate or major renovative pruning.",
+      "source": {
+        "page": 1,
+        "line_ids": [],
+        "bbox": [
+          0.08,
+          0.59,
+          0.84,
+          0.69
+        ],
+        "grounding": "image_only"
+      }
+    }
+  ],
+  "issues": [],
+  "run": {
+    "model": "claude-sonnet-5-5",
+    "effort": "low",
+    "method": "vision",
+    "input_tokens": 7127,
+    "output_tokens": 3504,
+    "cost_usd": 0.049294000000000004,
+    "seconds": 17.97,
+    "fallback_used": false
+  }
+}

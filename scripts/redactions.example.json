@@ -1,0 +1,8 @@
+[
+  {
+    "src": "<original report>.pdf",
+    "dst": "reports/<lab>/<name>-redacted.pdf",
+    "strings": ["<client name>", "<person name>", "<phone number>", "<client number>"],
+    "rects": {"0": [[366, 680, 485, 738]]}
+  }
+]

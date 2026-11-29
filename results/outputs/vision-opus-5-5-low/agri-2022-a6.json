@@ -1,0 +1,1236 @@
+{
+  "schema_version": "1.0",
+  "report": {
+    "document_type": "soil_test",
+    "lab_name": "AGRI 2000 ITALIA",
+    "lab_country": "IT",
+    "language": "it",
+    "input_kind": "pdf_text",
+    "decimal_separator": ",",
+    "lab_sample_id": "IT30415",
+    "client_sample_name": null,
+    "sampling_depth_cm": null,
+    "sampling_date": "10/02/2022",
+    "report_date": "28/02/2022"
+  },
+  "measurements": [
+    {
+      "id": "m1",
+      "analyte": "sand",
+      "analyte_label": "Sabbia",
+      "pool": "physical",
+      "expressed_as": null,
+      "method": {
+        "raw": "Tessitura Bouyoucous",
+        "code": "bouyoucos"
+      },
+      "value": {
+        "raw": "51,0",
+        "number": 51.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "%",
+        "normalized": "%"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": null,
+        "low": null,
+        "high": null,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [
+          "p1:L25"
+        ],
+        "label_line_ids": [
+          "p1:L24"
+        ],
+        "bbox": [
+          0.07126820958520147,
+          0.33448350582114655,
+          0.3692008682223188,
+          0.3491180742260884
+        ],
+        "quote": "51,0",
+        "grounding": "verified"
+      },
+      "review": {
+        "status": "auto_ok",
+        "reasons": []
+      }
+    },
+    {
+      "id": "m2",
+      "analyte": "silt",
+      "analyte_label": "Limo",
+      "pool": "physical",
+      "expressed_as": null,
+      "method": {
+        "raw": "Tessitura Bouyoucous",
+        "code": "bouyoucos"
+      },
+      "value": {
+        "raw": "34,0",
+        "number": 34.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "%",
+        "normalized": "%"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": null,
+        "low": null,
+        "high": null,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [
+          "p1:L29"
+        ],
+        "label_line_ids": [
+          "p1:L28"
+        ],
+        "bbox": [
+          0.07126820958520147,
+          0.3491642536641608,
+          0.3692008682223188,
+          0.3637988220691027
+        ],
+        "quote": "34,0",
+        "grounding": "verified"
+      },
+      "review": {
+        "status": "auto_ok",
+        "reasons": []
+      }
+    },
+    {
+      "id": "m3",
+      "analyte": "clay",
+      "analyte_label": "Argilla",
+      "pool": "physical",
+      "expressed_as": null,
+      "method": {
+        "raw": "Tessitura Bouyoucous",
+        "code": "bouyoucos"
+      },
+      "value": {
+        "raw": "15,0",
+        "number": 15.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "%",
+        "normalized": "%"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": null,
+        "low": null,
+        "high": null,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [
+          "p1:L33"
+        ],
+        "label_line_ids": [
+          "p1:L32"
+        ],
+        "bbox": [
+          0.07126820958520147,
+          0.3638450015071751,
+          0.3692008682223188,
+          0.37847956991211695
+        ],
+        "quote": "15,0",
+        "grounding": "verified"
+      },
+      "review": {
+        "status": "auto_ok",
+        "reasons": []
+      }
+    },
+    {
+      "id": "m4",
+      "analyte": "pH",
+      "analyte_label": "pH (Acqua)",
+      "pool": "other",
+      "expressed_as": null,
+      "method": {
+        "raw": "pH- Acqua 1:2",
+        "code": "water_1_2"
+      },
+      "value": {
+        "raw": "8,24",
+        "number": 8.24,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": null,
+        "normalized": "1"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": null,
+        "low": null,
+        "high": null,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [
+          "p1:L37"
+        ],
+        "label_line_ids": [
+          "p1:L36"
+        ],
+        "bbox": [
+          0.07126820958520147,
+          0.37852571310259275,
+          0.3690867835799725,
+          0.3931602815075346
+        ],
+        "quote": "8,24",
+        "grounding": "verified"
+      },
+      "review": {
+        "status": "auto_ok",
+        "reasons": []
+      }
+    },
+    {
+      "id": "m5",
+      "analyte": "EC",
+      "analyte_label": "Salinità",
+      "pool": "other",
+      "expressed_as": null,
+      "method": {
+        "raw": "Salinità 1:2 dS/m",
+        "code": "water_1_2"
+      },
+      "value": {
+        "raw": "0,32",
+        "number": 0.32,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "dS/m",
+        "normalized": "dS/m"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": null,
+        "low": null,
+        "high": null,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [
+          "p1:L41"
+        ],
+        "label_line_ids": [
+          "p1:L40"
+        ],
+        "bbox": [
+          0.06611570269116726,
+          0.393206460945607,
+          0.3690867835799725,
+          0.4078410293505489
+        ],
+        "quote": "0,32",
+        "grounding": "verified"
+      },
+      "review": {
+        "status": "auto_ok",
+        "reasons": []
+      }
+    },
+    {
+      "id": "m6",
+      "analyte": "CaCO3_total",
+      "analyte_label": "Calcare Totale",
+      "pool": "total",
+      "expressed_as": null,
+      "method": {
+        "raw": "Calcare Totale Gasvolumetrico (De Astis % CaCO3)",
+        "code": "calcimeter"
+      },
+      "value": {
+        "raw": "8,0",
+        "number": 8.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "%",
+        "normalized": "%"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": null,
+        "low": null,
+        "high": null,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [
+          "p1:L23"
+        ],
+        "label_line_ids": [
+          "p1:L22"
+        ],
+        "bbox": [
+          0.5285224421485006,
+          0.3198027942257289,
+          0.8037566783473347,
+          0.33443736263067075
+        ],
+        "quote": "8,0",
+        "grounding": "verified"
+      },
+      "review": {
+        "status": "auto_ok",
+        "reasons": []
+      }
+    },
+    {
+      "id": "m7",
+      "analyte": "CaCO3_active",
+      "analyte_label": "Calcare attivo",
+      "pool": "extractable",
+      "expressed_as": null,
+      "method": {
+        "raw": "Calcare attivo (Druineau %)",
+        "code": "druineau"
+      },
+      "value": {
+        "raw": "4,0",
+        "number": 4.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "%",
+        "normalized": "%"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": null,
+        "low": null,
+        "high": null,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [
+          "p1:L27"
+        ],
+        "label_line_ids": [
+          "p1:L26"
+        ],
+        "bbox": [
+          0.5285224421485006,
+          0.33448350582114655,
+          0.8037566783473347,
+          0.3491180742260884
+        ],
+        "quote": "4,0",
+        "grounding": "verified"
+      },
+      "review": {
+        "status": "auto_ok",
+        "reasons": []
+      }
+    },
+    {
+      "id": "m8",
+      "analyte": "CEC",
+      "analyte_label": "C.S.C.",
+      "pool": "other",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "11,00",
+        "number": 11.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "meq /100 g",
+        "normalized": "cmol(+)/kg"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": null,
+        "low": null,
+        "high": null,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [
+          "p1:L31"
+        ],
+        "label_line_ids": [
+          "p1:L30"
+        ],
+        "bbox": [
+          0.5285224421485006,
+          0.3491642536641608,
+          0.8139906167111779,
+          0.3637988220691027
+        ],
+        "quote": "11,00",
+        "grounding": "verified"
+      },
+      "review": {
+        "status": "auto_ok",
+        "reasons": []
+      }
+    },
+    {
+      "id": "m9",
+      "analyte": "CN_ratio",
+      "analyte_label": "C/N",
+      "pool": "ratio",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "5,4",
+        "number": 5.4,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": null,
+        "normalized": "1"
+      },
+      "kind": "derived",
+      "lab_reference": {
+        "range_raw": null,
+        "low": null,
+        "high": null,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [
+          "p1:L35"
+        ],
+        "label_line_ids": [
+          "p1:L34"
+        ],
+        "bbox": [
+          0.5285224421485006,
+          0.3638450015071751,
+          0.8037566783473347,
+          0.37847956991211695
+        ],
+        "quote": "5,4",
+        "grounding": "verified"
+      },
+      "review": {
+        "status": "auto_ok",
+        "reasons": []
+      }
+    },
+    {
+      "id": "m10",
+      "analyte": "Mg_K_ratio",
+      "analyte_label": "Mg / K",
+      "pool": "ratio",
+      "expressed_as": null,
+      "method": {
+        "raw": null,
+        "code": null
+      },
+      "value": {
+        "raw": "5,4",
+        "number": 5.4,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "meq/meq",
+        "normalized": "1"
+      },
+      "kind": "derived",
+      "lab_reference": {
+        "range_raw": null,
+        "low": null,
+        "high": null,
+        "rating_raw": null,
+        "rating": null,
+        "bar": null
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [
+          "p1:L39"
+        ],
+        "label_line_ids": [
+          "p1:L38"
+        ],
+        "bbox": [
+          0.5285224421485006,
+          0.37852571310259275,
+          0.8037566783473347,
+          0.3931602815075346
+        ],
+        "quote": "5,4",
+        "grounding": "verified"
+      },
+      "review": {
+        "status": "auto_ok",
+        "reasons": []
+      }
+    },
+    {
+      "id": "m11",
+      "analyte": "OM",
+      "analyte_label": "Sostanza Organica",
+      "pool": "total",
+      "expressed_as": null,
+      "method": {
+        "raw": "Sostanza Organica Met.Walkey Black",
+        "code": "walkley_black"
+      },
+      "value": {
+        "raw": "0,83",
+        "number": 0.83,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "%",
+        "normalized": "%"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": null,
+        "low": null,
+        "high": null,
+        "rating_raw": null,
+        "rating": null,
+        "bar": {
+          "label": "M.BAS.",
+          "level": "very_low",
+          "position": 0.118,
+          "measured_label": "M.BAS.",
+          "neighbour_label": "BASSO",
+          "status": "ambiguous"
+        }
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [
+          "p1:L44"
+        ],
+        "label_line_ids": [
+          "p1:L67"
+        ],
+        "bbox": [
+          0.07922245433871763,
+          0.4491779697547154,
+          0.36726970819245125,
+          0.4702841478095795
+        ],
+        "quote": "0,83",
+        "grounding": "verified"
+      },
+      "review": {
+        "status": "auto_ok",
+        "reasons": []
+      }
+    },
+    {
+      "id": "m12",
+      "analyte": "N",
+      "analyte_label": "Azoto Totale",
+      "pool": "total",
+      "expressed_as": null,
+      "method": {
+        "raw": "Azoto Totale Kjeldhal",
+        "code": "kjeldahl"
+      },
+      "value": {
+        "raw": "0,90",
+        "number": 0.9,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "‰",
+        "normalized": "g/kg"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": null,
+        "low": null,
+        "high": null,
+        "rating_raw": null,
+        "rating": null,
+        "bar": {
+          "label": "BASSO",
+          "level": "low",
+          "position": 0.311,
+          "measured_label": "BASSO",
+          "neighbour_label": null,
+          "status": "verified"
+        }
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [
+          "p1:L45"
+        ],
+        "label_line_ids": [
+          "p1:L68"
+        ],
+        "bbox": [
+          0.07922245433871763,
+          0.465140940079968,
+          0.36726970819245125,
+          0.4849648594049972
+        ],
+        "quote": "0,90",
+        "grounding": "verified"
+      },
+      "review": {
+        "status": "auto_ok",
+        "reasons": []
+      }
+    },
+    {
+      "id": "m13",
+      "analyte": "P",
+      "analyte_label": "Fosforo assim. P",
+      "pool": "extractable",
+      "expressed_as": null,
+      "method": {
+        "raw": "Fosforo assim. colorim Olsen",
+        "code": "olsen"
+      },
+      "value": {
+        "raw": "12",
+        "number": 12.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "ppm",
+        "normalized": "mg/kg"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": null,
+        "low": null,
+        "high": null,
+        "rating_raw": null,
+        "rating": null,
+        "bar": {
+          "label": "BASSO",
+          "level": "low",
+          "position": 0.253,
+          "measured_label": "BASSO",
+          "neighbour_label": null,
+          "status": "verified"
+        }
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [
+          "p1:L46"
+        ],
+        "label_line_ids": [
+          "p1:L69"
+        ],
+        "bbox": [
+          0.07922245433871763,
+          0.4810998869219976,
+          0.36016965009155993,
+          0.49964560724801144
+        ],
+        "quote": "12",
+        "grounding": "verified"
+      },
+      "review": {
+        "status": "auto_ok",
+        "reasons": []
+      }
+    },
+    {
+      "id": "m14",
+      "analyte": "K",
+      "analyte_label": "Potassio sc. K",
+      "pool": "exchangeable",
+      "expressed_as": null,
+      "method": {
+        "raw": "Ext Cl.Bario",
+        "code": "bacl2"
+      },
+      "value": {
+        "raw": "440",
+        "number": 440.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "ppm",
+        "normalized": "mg/kg"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": null,
+        "low": null,
+        "high": null,
+        "rating_raw": null,
+        "rating": null,
+        "bar": {
+          "label": "M.ALTO",
+          "level": "very_high",
+          "position": 1.0,
+          "measured_label": "M.ALTO",
+          "neighbour_label": null,
+          "status": "verified"
+        }
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [
+          "p1:L47"
+        ],
+        "label_line_ids": [
+          "p1:L70"
+        ],
+        "bbox": [
+          0.07922245433871763,
+          0.4970708317185029,
+          0.3648385083316391,
+          0.514326318843429
+        ],
+        "quote": "440",
+        "grounding": "verified"
+      },
+      "review": {
+        "status": "auto_ok",
+        "reasons": []
+      }
+    },
+    {
+      "id": "m15",
+      "analyte": "Ca",
+      "analyte_label": "Calcio sc. Ca",
+      "pool": "exchangeable",
+      "expressed_as": null,
+      "method": {
+        "raw": "Ext Cl.Bario",
+        "code": "bacl2"
+      },
+      "value": {
+        "raw": "4584",
+        "number": 4584.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "ppm",
+        "normalized": "mg/kg"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": null,
+        "low": null,
+        "high": null,
+        "rating_raw": null,
+        "rating": null,
+        "bar": {
+          "label": "M.ALTO",
+          "level": "very_high",
+          "position": 0.897,
+          "measured_label": "M.ALTO",
+          "neighbour_label": null,
+          "status": "verified"
+        }
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [
+          "p1:L48"
+        ],
+        "label_line_ids": [
+          "p1:L71"
+        ],
+        "bbox": [
+          0.07922245433871763,
+          0.5130338382913521,
+          0.3695074178341952,
+          0.5290316063093436
+        ],
+        "quote": "4584",
+        "grounding": "verified"
+      },
+      "review": {
+        "status": "auto_ok",
+        "reasons": []
+      }
+    },
+    {
+      "id": "m16",
+      "analyte": "Mg",
+      "analyte_label": "Magnesio sc. Mg",
+      "pool": "exchangeable",
+      "expressed_as": null,
+      "method": {
+        "raw": "Ext Cl.Bario",
+        "code": "bacl2"
+      },
+      "value": {
+        "raw": "729",
+        "number": 729.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "ppm",
+        "normalized": "mg/kg"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": null,
+        "low": null,
+        "high": null,
+        "rating_raw": null,
+        "rating": null,
+        "bar": {
+          "label": "M.ALTO",
+          "level": "very_high",
+          "position": 1.0,
+          "measured_label": "M.ALTO",
+          "neighbour_label": null,
+          "status": "verified"
+        }
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [
+          "p1:L49"
+        ],
+        "label_line_ids": [
+          "p1:L72"
+        ],
+        "bbox": [
+          0.07922245433871763,
+          0.5289927851333818,
+          0.3648385083316391,
+          0.5449905531513733
+        ],
+        "quote": "729",
+        "grounding": "verified"
+      },
+      "review": {
+        "status": "auto_ok",
+        "reasons": []
+      }
+    },
+    {
+      "id": "m17",
+      "analyte": "Na",
+      "analyte_label": "Sodio sc. Na",
+      "pool": "exchangeable",
+      "expressed_as": null,
+      "method": {
+        "raw": "Ext Cl.Bario",
+        "code": "bacl2"
+      },
+      "value": {
+        "raw": "105",
+        "number": 105.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "ppm",
+        "normalized": "mg/kg"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": null,
+        "low": null,
+        "high": null,
+        "rating_raw": null,
+        "rating": null,
+        "bar": {
+          "label": "M.BAS.",
+          "level": "very_low",
+          "position": 0.064,
+          "measured_label": "M.BAS.",
+          "neighbour_label": null,
+          "status": "verified"
+        }
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [
+          "p1:L50"
+        ],
+        "label_line_ids": [
+          "p1:L73"
+        ],
+        "bbox": [
+          0.07922245433871763,
+          0.5449557554586343,
+          0.3648385083316391,
+          0.5609535234766259
+        ],
+        "quote": "105",
+        "grounding": "verified"
+      },
+      "review": {
+        "status": "auto_ok",
+        "reasons": []
+      }
+    },
+    {
+      "id": "m18",
+      "analyte": "Fe",
+      "analyte_label": "Ferro ass. Fe",
+      "pool": "extractable",
+      "expressed_as": null,
+      "method": {
+        "raw": "Met. Lindsay e Norwell",
+        "code": "dtpa_lindsay_norvell"
+      },
+      "value": {
+        "raw": "3,8",
+        "number": 3.8,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "ppm",
+        "normalized": "mg/kg"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": null,
+        "low": null,
+        "high": null,
+        "rating_raw": null,
+        "rating": null,
+        "bar": {
+          "label": "BASSO",
+          "level": "low",
+          "position": 0.225,
+          "measured_label": "BASSO",
+          "neighbour_label": null,
+          "status": "verified"
+        }
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [
+          "p1:L51"
+        ],
+        "label_line_ids": [
+          "p1:L74"
+        ],
+        "bbox": [
+          0.07922245433871763,
+          0.559846340638384,
+          0.3626007730586567,
+          0.5769164575542819
+        ],
+        "quote": "3,8",
+        "grounding": "verified"
+      },
+      "review": {
+        "status": "auto_ok",
+        "reasons": []
+      }
+    },
+    {
+      "id": "m19",
+      "analyte": "Mn",
+      "analyte_label": "Manganese ass. Mn",
+      "pool": "extractable",
+      "expressed_as": null,
+      "method": {
+        "raw": "Met. Lindsay e Norwell",
+        "code": "dtpa_lindsay_norvell"
+      },
+      "value": {
+        "raw": "2,6",
+        "number": 2.6,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "ppm",
+        "normalized": "mg/kg"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": null,
+        "low": null,
+        "high": null,
+        "rating_raw": null,
+        "rating": null,
+        "bar": {
+          "label": "NORMALE",
+          "level": "optimum",
+          "position": 0.399,
+          "measured_label": "NORMALE",
+          "neighbour_label": "BASSO",
+          "status": "ambiguous"
+        }
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [
+          "p1:L52"
+        ],
+        "label_line_ids": [
+          "p1:L75"
+        ],
+        "bbox": [
+          0.07922245433871763,
+          0.5745271247289948,
+          0.3626007730586567,
+          0.5928834513627574
+        ],
+        "quote": "2,6",
+        "grounding": "verified"
+      },
+      "review": {
+        "status": "auto_ok",
+        "reasons": []
+      }
+    },
+    {
+      "id": "m20",
+      "analyte": "Zn",
+      "analyte_label": "Zinco ass. Zn",
+      "pool": "extractable",
+      "expressed_as": null,
+      "method": {
+        "raw": "Met. Lindsay e Norwell",
+        "code": "dtpa_lindsay_norvell"
+      },
+      "value": {
+        "raw": "4,0",
+        "number": 4.0,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "ppm",
+        "normalized": "mg/kg"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": null,
+        "low": null,
+        "high": null,
+        "rating_raw": null,
+        "rating": null,
+        "bar": {
+          "label": "M.ALTO",
+          "level": "very_high",
+          "position": 1.0,
+          "measured_label": "M.ALTO",
+          "neighbour_label": null,
+          "status": "verified"
+        }
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [
+          "p1:L53"
+        ],
+        "label_line_ids": [
+          "p1:L76"
+        ],
+        "bbox": [
+          0.07922245433871763,
+          0.5892078363244125,
+          0.3626007730586567,
+          0.6088463854404134
+        ],
+        "quote": "4,0",
+        "grounding": "verified"
+      },
+      "review": {
+        "status": "auto_ok",
+        "reasons": []
+      }
+    },
+    {
+      "id": "m21",
+      "analyte": "Cu",
+      "analyte_label": "Rame ass. Cu",
+      "pool": "extractable",
+      "expressed_as": null,
+      "method": {
+        "raw": "Met. Lindsay e Norwell",
+        "code": "dtpa_lindsay_norvell"
+      },
+      "value": {
+        "raw": "1,1",
+        "number": 1.1,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "ppm",
+        "normalized": "mg/kg"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": null,
+        "low": null,
+        "high": null,
+        "rating_raw": null,
+        "rating": null,
+        "bar": {
+          "label": "ALTO",
+          "level": "high",
+          "position": 0.697,
+          "measured_label": "ALTO",
+          "neighbour_label": null,
+          "status": "verified"
+        }
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [
+          "p1:L54"
+        ],
+        "label_line_ids": [
+          "p1:L77"
+        ],
+        "bbox": [
+          0.07922245433871763,
+          0.6038885479198302,
+          0.3626007730586567,
+          0.6246693312999881
+        ],
+        "quote": "1,1",
+        "grounding": "verified"
+      },
+      "review": {
+        "status": "auto_ok",
+        "reasons": []
+      }
+    },
+    {
+      "id": "m22",
+      "analyte": "B",
+      "analyte_label": "Boro ass. B",
+      "pool": "extractable",
+      "expressed_as": null,
+      "method": {
+        "raw": "Boro assim. Azometina H",
+        "code": "azomethine_h"
+      },
+      "value": {
+        "raw": "0,5",
+        "number": 0.5,
+        "qualifier": "=",
+        "indicative": false
+      },
+      "unit": {
+        "raw": "ppm",
+        "normalized": "mg/kg"
+      },
+      "kind": "measured",
+      "lab_reference": {
+        "range_raw": null,
+        "low": null,
+        "high": null,
+        "rating_raw": null,
+        "rating": null,
+        "bar": {
+          "label": "NORMALE",
+          "level": "optimum",
+          "position": 0.391,
+          "measured_label": "NORMALE",
+          "neighbour_label": "BASSO",
+          "status": "ambiguous"
+        }
+      },
+      "source": {
+        "page": 1,
+        "value_line_ids": [
+          "p1:L55"
+        ],
+        "label_line_ids": [
+          "p1:L78"
+        ],
+        "bbox": [
+          0.07922245433871763,
+          0.6185692957628445,
+          0.3626007730586567,
+          0.6406322653776442
+        ],
+        "quote": "0,5",
+        "grounding": "verified"
+      },
+      "review": {
+        "status": "auto_ok",
+        "reasons": []
+      }
+    }
+  ],
+  "advice": [],
+  "issues": [],
+  "run": {
+    "model": "claude-opus-5-5",
+    "effort": "low",
+    "method": "vision",
+    "input_tokens": 9718,
+    "output_tokens": 4084,
+    "cost_usd": 0.12055199999999999,
+    "seconds": 27.24,
+    "fallback_used": false
+  }
+}

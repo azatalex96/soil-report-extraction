@@ -1,0 +1,8 @@
+[
+  {"id": "agri-2022-a6", "kind": "pdf", "split": "dev", "inputs": ["reports/agri-italia/AGRI-2022-A6-redacted.pdf"], "gold": "eval/gold/agri-2022-a6.json", "pages": null, "text_source": "reports/agri-italia/AGRI-2022-A6-redacted.pdf"},
+  {"id": "eurofins-2024-a6", "kind": "pdf", "split": "dev", "inputs": ["reports/eurofins/Eurofins-2024-A6-redacted.pdf"], "gold": "eval/gold/eurofins-2024-a6.json", "pages": null, "text_source": "reports/eurofins/Eurofins-2024-A6-redacted.pdf"},
+  {"id": "pennstate-sample", "kind": "pdf", "split": "heldout", "inputs": ["reports/penn-state/PennState-Sample-Soil-Test-Report-Tree-Fruits.pdf"], "gold": "eval/gold/pennstate-sample.json", "pages": null, "text_source": "reports/penn-state/PennState-Sample-Soil-Test-Report-Tree-Fruits.pdf"},
+  {"id": "agri-2022-a6-photo", "kind": "photo", "split": "dev", "inputs": ["reports/photos/agri-2022-a6.jpg"], "gold": "eval/gold/agri-2022-a6.json", "pages": [1], "text_source": "reports/agri-italia/AGRI-2022-A6-redacted.pdf"},
+  {"id": "eurofins-2024-a6-p1-photo", "kind": "photo", "split": "dev", "inputs": ["reports/photos/eurofins-2024-a6-p1.jpg"], "gold": "eval/gold/eurofins-2024-a6.json", "pages": [1], "text_source": "reports/eurofins/Eurofins-2024-A6-redacted.pdf"},
+  {"id": "pennstate-sample-photo", "kind": "photo", "split": "heldout", "inputs": ["reports/photos/pennstate-sample-p1.jpg"], "gold": "eval/gold/pennstate-sample.json", "pages": [1], "text_source": "reports/penn-state/PennState-Sample-Soil-Test-Report-Tree-Fruits.pdf"}
+]
